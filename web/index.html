@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MaraeAI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <header class="app-header">
+            <h1>MaraeAI</h1>
+            <p>Exploring knowledge through structured information.</p>
+        </header>
+
+
+        <section class="chat-container">
+
+            <div id="chat-messages" class="chat-messages">
+
+                <div class="message assistant-message">
+                    <div class="message-content">
+                        Kia ora! I'm MaraeAI. Ask me a question to explore the knowledge stored in my database.
+                    </div>
+                </div>
+
+            </div>
+
+
+            <form id="chat-form" class="chat-form">
+
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Ask MaraeAI a question..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="send-button">
+                    Send
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <footer class="app-footer">
+            <p>Small Language Model Development Project</p>
+        </footer>
+
+    </main>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
