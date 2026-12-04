@@ -50,3 +50,8 @@ This is a reviewable, additive patch specification for `researchv3.md`. Apply it
 The existing V3 coverage summary reports counts that do not match the arrays it describes (relationships, assertions, events and sources). Recompute every count from the final JSON arrays when this patch is merged; do not copy forward the stale totals. Re-run the existing referential-integrity checks after assigning final IDs. This patch specification intentionally does not guess those final totals.
 
 The source list above records evidence and intended changes; it does not independently validate every genealogical relationship in the three charts. Keep chart-derived relationships pending source-by-source reconciliation and local review.
+
+
+## Machine-readable companion
+
+The corresponding structured patch records are in [`researchv3_addendum.json`](researchv3_addendum.json). It contains source records, the Te Pahi and Roimata wharekai entities, their relationship, direct source additions for the eight existing marae, and the locality-scoped Ngāti Patu name correction. Merge it with the matching V3 arrays and apply its source/variant updates; then recompute coverage counts and validation results.
