@@ -229,7 +229,7 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
   "generated": "2026-12-04",
   "entities": [
     {"entity_id":"ENT-001","entity_type":"iwi","primary_name":"Whakatōhea","description":"Māori iwi of the eastern Bay of Plenty centred on Ōpōtiki. Traditional territory is described in multiple, source-specific ways (AST-V2-001, AST-V2-002). The iwi comprises a contemporary set of recognised hapū, but historical records refer to a much larger number of hapū and smaller groups.","context":"Recognised iwi in the Māori Fisheries Act 2004. Population: 12,177 (Census 2013); over 16,000 members per 2024 parliamentary statement.","location_information":"Eastern Bay of Plenty, North Island, New Zealand.","source_references":["SRC-001","SRC-002","SRC-003","SRC-004","SRC-V2-029"]},
-    {"entity_id":"ENT-002","entity_type":"hapū","primary_name":"Ngāti Rua","description":"Hapū of Whakatōhea. Also recorded as Ngāti Ruatākena. Descended from Ruatakena. In pre-colonial times maintained the eastern boundary of Whakatōhea.","context":"One of the six hapū represented on the Whakatōhea Māori Trust Board from 1952. Principal hapū of Ōmarumutu marae.","location_information":"Ōmarumutu; eastern Whakatōhea rohe.","source_references":["SRC-001","SRC-003","SRC-014","SRC-V2-030"]},
+    {"entity_id":"ENT-002","entity_type":"hapū","primary_name":"Ngāti Rua","description":"Hapū of Whakatōhea. Also recorded as Ngāti Ruatākenga (Māori Maps) and Ngāti Ruatākena (other V3 sources). Descended from Ruatakena. In pre-colonial times maintained the eastern boundary of Whakatōhea.","context":"One of the six hapū represented on the Whakatōhea Māori Trust Board from 1952. Principal hapū of Ōmarumutu marae.","location_information":"Ōmarumutu; eastern Whakatōhea rohe.","source_references":["SRC-001","SRC-003","SRC-014","SRC-V2-030","SRC-V3-044"]},
     {"entity_id":"ENT-003","entity_type":"hapū","primary_name":"Ngāi Tamahaua","description":"Hapū of Whakatōhea. Also known as Ngāi Tama. Descended from Tamahauā.","context":"One of the six hapū represented on the Whakatōhea Māori Trust Board from 1952.","location_information":"Ōpape.","source_references":["SRC-001","SRC-003","SRC-014"]},
     {"entity_id":"ENT-004","entity_type":"hapū","primary_name":"Ngāti Patumoana","description":"Hapū of Whakatōhea. Also referred to as Ngāti Patu.","context":"One of the six hapū represented on the Whakatōhea Māori Trust Board from 1952.","location_information":"Waiaua.","source_references":["SRC-001","SRC-003","SRC-014"]},
     {"entity_id":"ENT-005","entity_type":"hapū","primary_name":"Ngāti Ngāhere","description":"Hapū of Whakatōhea.","context":"One of the six hapū represented on the Whakatōhea Māori Trust Board from 1952.","location_information":"Te Rere, Ōpōtiki.","source_references":["SRC-001","SRC-003","SRC-014"]},
@@ -434,7 +434,9 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
     {"variant_id":"NV-V3-004","associated_entity_id":"ENT-031","recorded_name":"Waioweka","variant_type":"source_spelling","historical_context":"Macronless form used in the Ōpeke Marae profile for the awa also identified there as Te Awa a Tamatea.","source_id":"SRC-V3-048"},
     {"variant_id":"NV-V3-005","associated_entity_id":"ENT-023","recorded_name":"Te Poho o Kahungunui","variant_type":"source_spelling_conflict","historical_context":"Maromahue’s Māori Maps profile uses “Te Poho o Kahungunui” in the prose and “Te Poho o Kahungunu” in key information; preserve both as profile forms pending local confirmation.","source_id":"SRC-V3-051"},
     {"variant_id":"NV-V3-006","associated_entity_id":"ENT-033","recorded_name":"Waiotahi","variant_type":"source_spelling_conflict","historical_context":"Maromahue’s Māori Maps profile calls the associated awa Waiotahe in prose and Waiotahi in key information. Preserve the discrepancy without treating the spellings as confirmed aliases.","source_id":"SRC-V3-051"},
-    {"variant_id":"NV-V3-007","associated_entity_id":"ENT-011","recorded_name":"Terere Moari","variant_type":"profile_recorded_name","historical_context":"Māori Maps' profile prose calls the marae Terere and gives “Terere Moari” as a further form. Keep it attached to the Terere/Te Rere marae record, with the user's confirmation that Terere and Te Rere refer to the same marae.","source_id":"SRC-V3-047"}
+    {"variant_id":"NV-V3-007","associated_entity_id":"ENT-011","recorded_name":"Terere Moari","variant_type":"profile_recorded_name","historical_context":"Māori Maps' profile prose calls the marae Terere and gives “Terere Moari” as a further form. Keep it attached to the Terere/Te Rere marae record, with the user's confirmation that Terere and Te Rere refer to the same marae.","source_id":"SRC-V3-047"},
+    {"variant_id":"NV-V3-008","associated_entity_id":"ENT-002","recorded_name":"Ngāti Ruatākenga","variant_type":"source_recorded_full_name","historical_context":"Māori Maps lists Ōmarumutu’s principal hapū as Ngāti Ruatākenga (also known as Ngāti Rua). Retained alongside V3’s Ngāti Ruatākena form from other sources.","source_id":"SRC-V3-044"},
+    {"variant_id":"NV-V3-009","associated_entity_id":"ENT-009","recorded_name":"Opape","variant_type":"source_spelling","historical_context":"Māori Maps profile spelling without macrons; V3 retains Ōpape as the display name.","source_id":"SRC-V3-045"}
   ]
 }
 ```
@@ -549,7 +551,7 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
       "entities": 69,
       "relationships": 60,
       "assertions": 27,
-      "name_variants": 18,
+      "name_variants": 20,
       "events": 15,
       "sources": 53
     },
@@ -764,7 +766,7 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
       "added_assertions": 12,
       "added_events": 4,
       "added_sources": 22,
-      "added_name_variants": 7,
+      "added_name_variants": 9,
       "notes": "Recomputed from the V3 dataset's original additions plus this source-backed marae detail consolidation."
     },
     "remaining_unresolved_items": [
