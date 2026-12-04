@@ -225,8 +225,8 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
 
 ```json
 {
-  "version": "3.0",
-  "generated": "2026-12-03",
+  "version": "3.1",
+  "generated": "2026-12-04",
   "entities": [
     {"entity_id":"ENT-001","entity_type":"iwi","primary_name":"Whakatōhea","description":"Māori iwi of the eastern Bay of Plenty centred on Ōpōtiki. Traditional territory is described in multiple, source-specific ways (AST-V2-001, AST-V2-002). The iwi comprises a contemporary set of recognised hapū, but historical records refer to a much larger number of hapū and smaller groups.","context":"Recognised iwi in the Māori Fisheries Act 2004. Population: 12,177 (Census 2013); over 16,000 members per 2024 parliamentary statement.","location_information":"Eastern Bay of Plenty, North Island, New Zealand.","source_references":["SRC-001","SRC-002","SRC-003","SRC-004","SRC-V2-029"]},
     {"entity_id":"ENT-002","entity_type":"hapū","primary_name":"Ngāti Rua","description":"Hapū of Whakatōhea. Also recorded as Ngāti Ruatākena. Descended from Ruatakena. In pre-colonial times maintained the eastern boundary of Whakatōhea.","context":"One of the six hapū represented on the Whakatōhea Māori Trust Board from 1952. Principal hapū of Ōmarumutu marae.","location_information":"Ōmarumutu; eastern Whakatōhea rohe.","source_references":["SRC-001","SRC-003","SRC-014","SRC-V2-030"]},
@@ -236,22 +236,22 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
     {"entity_id":"ENT-006","entity_type":"hapū","primary_name":"Ngāti Ira","description":"Hapū of Whakatōhea. Also referred to as Ngāti Irapuaia.","context":"One of the six hapū represented on the Whakatōhea Māori Trust Board from 1952. Closely associated with the Waiōweka River.","location_information":"Ōpeke (Waioeka).","source_references":["SRC-001","SRC-003","SRC-014","SRC-V2-030"]},
     {"entity_id":"ENT-007","entity_type":"hapū_or_iwi","primary_name":"Te Ūpokorehe","description":"A tribal group centred on Ōhiwa Harbour and Waiotahe. Its status is contested: described in some sources as a hapū of Whakatōhea, and in other sources as an iwi in its own right with separate whakapapa lines. The Supreme Court in 2025 explicitly declined to determine whether Te Ūpokorehe is a hapū or an iwi.","context":"Included as one of the six entities in the poutarāwhare adopted by the pūkenga in the 2025 Supreme Court takutai moana litigation, but that court made no ruling on its status. Represented by Te Upokorehe Iwi Resource Management Team for RMA purposes.","location_information":"Ōhiwa Harbour; Kutarere; Waiotahe; Roimata; Maromahue.","source_references":["SRC-V2-027","SRC-V2-028","SRC-V2-029","SRC-017"]},
     {"entity_id":"ENT-V2-051","entity_type":"hapū","primary_name":"Ngāti Muriwai","description":"A group recognised in some contexts as a seventh hapū of Whakatōhea. Its separate hapū status and relationship to Ngāti Rua are contested.","context":"The Waitangi Tribunal noted the contemporary hapū landscape is 'five, six or seven hapū'. Evidence refers to a split from Ngāti Muriwai-a-Rua in the 1870s.","location_information":"Ōmarumutu; Ōpape.","source_references":["SRC-V2-029","SRC-V2-042"]},
-    {"entity_id":"ENT-008","entity_type":"marae","primary_name":"Ōmarumutu","description":"Marae of Whakatōhea. Principal hapū: Ngāti Rua (Ngāti Ruatākena). Wharenui: Tūtāmure. Wharekai: Hine-i-kauia.","context":"Active and functional. Connects ancestrally to Mataatua and Nukutere waka, the maunga Mākeo, and the awa Waiaua.","location_information":"24 Ōmarumutu Road, Ōmarumutu.","source_references":["SRC-003","SRC-014","SRC-V2-026"]},
-    {"entity_id":"ENT-009","entity_type":"marae","primary_name":"Ōpape","description":"Marae of Whakatōhea. Principal hapū: Ngāi Tamahaua. Wharenui: Muriwai.","context":"Active and functional. Located within the Ōpape Native Reserve area.","location_information":"76C Ōpape Road, Ōpape.","source_references":["SRC-003","SRC-014"]},
-    {"entity_id":"ENT-010","entity_type":"marae","primary_name":"Waiaua","description":"Marae of Whakatōhea. Principal hapū: Ngāti Patumoana. Wharenui: Ruamoko (opened 1899).","context":"Active and functional.","location_information":"203 Old Motu Road, Waiaua.","source_references":["SRC-003","SRC-014","SRC-016"]},
-    {"entity_id":"ENT-011","entity_type":"marae","primary_name":"Te Rere","description":"Marae of Whakatōhea. Principal hapū: Ngāti Ngāhere. Wharenui: Te Iringa.","context":"Active and functional. Also recorded as Terere.","location_information":"50A Te Rere Pā Road, Ōpōtiki.","source_references":["SRC-003","SRC-014"]},
-    {"entity_id":"ENT-012","entity_type":"marae","primary_name":"Ōpeke","description":"Marae of Whakatōhea. Principal hapū: Ngāti Ira. Wharenui: Irapuaia.","context":"Active and functional. Also recorded as Opekerau / Waioeka.","location_information":"18–20 Waioeka Pā Road, Waioeka.","source_references":["SRC-003","SRC-014"]},
-    {"entity_id":"ENT-013","entity_type":"marae","primary_name":"Roimata","description":"Marae on the shores of Ōhiwa Harbour, the westernmost marae in the Whakatōhea rohe. Principal hapū: Te Ūpokorehe. Wharenui: Te Ao Marama. Wharekai: Te Umutao Noa a Tairongo.","context":"Active and functional. Connects ancestrally to Mataatua waka, the maunga Hiwarau, the awa Te Karaka, and the moana Tairongo.","location_information":"200 Hiwarau Road, Kutarere.","source_references":["SRC-003","SRC-014","SRC-V2-026"]},
-    {"entity_id":"ENT-014","entity_type":"marae","primary_name":"Kutarere","description":"Marae at Kutarere, about 18 km west of Ōpōtiki. Principal hapū: Te Ūpokorehe. Wharenui: Te Poho o Tamaterangi. Wharekai: Ani-i-waho.","context":"Active and functional. Connects ancestrally to Mataatua and Nukutere waka, the maunga Tirotirowhitu, and the awa Kutarere.","location_information":"435 State Highway 2, Kutarere.","source_references":["SRC-003","SRC-014","SRC-V2-026"]},
-    {"entity_id":"ENT-015","entity_type":"marae","primary_name":"Maromahue","description":"Marae at the mouth of the Waiotahe Valley. Principal hapū: Te Ūpokorehe. Wharenui: Te Poho o Kahungunu (built 1916). Wharekai: Pouwharekura.","context":"Active and functional. Sits within the traditional passageway that Tūhoe used to access Ōhiwa Harbour from Te Urewera. Connects ancestrally to Mataatua and Nukutere waka, the maunga Pukenui-o-raho, and the awa Waiotahe.","location_information":"323 Waiotahe Valley Road, Ōpōtiki.","source_references":["SRC-003","SRC-014","SRC-018","SRC-V2-026"]},
-    {"entity_id":"ENT-016","entity_type":"wharenui","primary_name":"Tūtāmure","description":"Meeting house at Ōmarumutu marae.","context":"Named after the ancestor Tūtāmure. Dining room is named Hine-i-kauia.","location_information":"Ōmarumutu marae, Ōmarumutu.","source_references":["SRC-014","SRC-023"]},
-    {"entity_id":"ENT-017","entity_type":"wharenui","primary_name":"Muriwai","description":"Meeting house at Ōpape marae.","context":"Named after the ancestress Muriwai.","location_information":"Ōpape marae, Ōpape.","source_references":["SRC-014"]},
-    {"entity_id":"ENT-018","entity_type":"wharenui","primary_name":"Ruamoko","description":"Meeting house at Waiaua marae. Opened in 1899.","context":null,"location_information":"Waiaua marae, Waiaua.","source_references":["SRC-014","SRC-016"]},
-    {"entity_id":"ENT-019","entity_type":"wharenui","primary_name":"Te Iringa","description":"Meeting house at Te Rere marae.","context":null,"location_information":"Te Rere marae, Ōpōtiki.","source_references":["SRC-014"]},
-    {"entity_id":"ENT-020","entity_type":"wharenui","primary_name":"Irapuaia","description":"Meeting house at Ōpeke marae.","context":"Dining hall: Te Kurapare.","location_information":"Ōpeke marae, Waioeka.","source_references":["SRC-014","SRC-016"]},
-    {"entity_id":"ENT-021","entity_type":"wharenui","primary_name":"Te Ao Marama","description":"Meeting house at Roimata marae.","context":null,"location_information":"Roimata marae, Kutarere.","source_references":["SRC-014"]},
-    {"entity_id":"ENT-022","entity_type":"wharenui","primary_name":"Te Poho o Tamaterangi","description":"Meeting house at Kutarere marae.","context":"Named after Tamaterangi, connected to Kahungunu.","location_information":"Kutarere marae, Kutarere.","source_references":["SRC-014","SRC-018"]},
-    {"entity_id":"ENT-023","entity_type":"wharenui","primary_name":"Te Poho o Kahungunu","description":"Meeting house at Maromahue marae. Built in 1916.","context":"Includes whakaio of Tūtāmure, his brother Tamataipunoa, and his Ngāti Kahungunu wife Tauheikuri.","location_information":"Maromahue marae, Ōpōtiki.","source_references":["SRC-018"]},
+    {"entity_id":"ENT-008","entity_type":"marae","primary_name":"Ōmarumutu","description":"Marae of Whakatōhea. Principal hapū: Ngāti Ruatākenga (also known as Ngāti Rua). Wharenui: Tūtāmure; wharekai: Hine-i-Kauia. Māori Maps records ancestral connections to Mātaatua and Nukutere waka, Mākeo and the Waiaua awa.","context":"Active and functional. Connects ancestrally to Mataatua and Nukutere waka, the maunga Mākeo, and the awa Waiaua.","location_information":"24 Ōmarumutu Road, Ōmarumutu.","source_references":["SRC-003","SRC-014","SRC-V2-026","SRC-V3-044","SRC-V3-052"]},
+    {"entity_id":"ENT-009","entity_type":"marae","primary_name":"Ōpape","description":"Marae of Whakatōhea. Principal hapū: Ngāi Tamahaua (also known as Ngāi Tama). Wharenui: Muriwai; wharekai: Tapairu. Māori Maps records ancestral connections to Mātaatua and Nukutere waka, Tarakeha and Opepe awa.","context":"Active and functional. Located within the Ōpape Native Reserve area.","location_information":"76C Ōpape Road, Ōpape.","source_references":["SRC-003","SRC-014","SRC-V3-045"]},
+    {"entity_id":"ENT-010","entity_type":"marae","primary_name":"Waiaua","description":"Marae of Whakatōhea. Principal hapū: Ngāti Patumoana; Māori Maps lists the hapū as “Ngāti Patumoana (Ngāti Patu)”. Wharenui: Ruamoko (opened 1899); wharekai: Te Puritanga. Māori Maps records Mākeo and Waiaua as ancestral connections.","context":"Active and functional.","location_information":"203 Old Motu Road, Waiaua.","source_references":["SRC-003","SRC-014","SRC-016","SRC-V3-046","SRC-V3-052"]},
+    {"entity_id":"ENT-011","entity_type":"marae","primary_name":"Te Rere","description":"Marae of Whakatōhea, listed by Māori Maps as Terere and located at 50A Te Rere Pā Road. Principal hapū: Ngāti Ngāhere. Wharenui: Te Iringa; wharekai: Whiripare. The profile records Maungarangi and Ōtara and Pakihi awa.","context":"Active and functional. Also recorded as Terere.","location_information":"50A Te Rere Pā Road, Ōpōtiki.","source_references":["SRC-003","SRC-014","SRC-V3-047","SRC-V3-053"]},
+    {"entity_id":"ENT-012","entity_type":"marae","primary_name":"Ōpeke","description":"Marae of Whakatōhea. Māori Maps identifies the hapū as Ngāti Īrapuaia (also known as Ngāti Ira). Wharenui: Irapuaia; wharekai: Te Kurapare. The profile records Mātiti and Ruahema as maunga and Te Awa a Tamatea (also Waioweka) as awa.","context":"Active and functional. Also recorded as Opekerau / Waioeka.","location_information":"18–20 Waioeka Pā Road, Waioeka.","source_references":["SRC-003","SRC-014","SRC-V3-048"]},
+    {"entity_id":"ENT-013","entity_type":"marae","primary_name":"Roimata","description":"Marae on the shores of Ōhiwa Harbour and the westernmost marae in the Whakatōhea rohe. Principal hapū: Te Ūpokorehe. Wharenui: Te Ao Marama. Wharekai: Umu Tao Noa a Tairongo (preferred local spelling; Māori Maps displays “Te Umutao Noa a Tairongo”). Māori Maps records Hiwarau, Te Karaka and Tairongo.","context":"Active and functional. Connects ancestrally to Mataatua waka, the maunga Hiwarau, the awa Te Karaka, and the moana Tairongo.","location_information":"200 Hiwarau Road, Kutarere.","source_references":["SRC-003","SRC-014","SRC-V2-026","SRC-V3-049","SRC-V3-053"]},
+    {"entity_id":"ENT-014","entity_type":"marae","primary_name":"Kutarere","description":"Marae of Te Ūpokorehe, Whakatōhea. Wharenui: Te Poho o Tamaterangi; wharekai: Ani-i-waho. Māori Maps records Tirotirowhitu and the Kutarere awa as ancestral connections.","context":"Active and functional. Connects ancestrally to Mataatua and Nukutere waka, the maunga Tirotirowhitu, and the awa Kutarere.","location_information":"435 State Highway 2, Kutarere.","source_references":["SRC-003","SRC-014","SRC-V2-026","SRC-V3-050"]},
+    {"entity_id":"ENT-015","entity_type":"marae","primary_name":"Maromahue","description":"Marae of Te Ūpokorehe at the mouth of the Waiotahe Valley. Wharenui: Te Poho o Kahungunu (built 1916; Māori Maps also spells the name Kahungunui in its prose); wharekai: Pouwharekura. Māori Maps records Pukenui-o-raho and the Waiotahe/Waiotahi awa.","context":"Active and functional. Sits within the traditional passageway that Tūhoe used to access Ōhiwa Harbour from Te Urewera. Connects ancestrally to Mataatua and Nukutere waka, the maunga Pukenui-o-raho, and the awa Waiotahe.","location_information":"323 Waiotahe Valley Road, Ōpōtiki.","source_references":["SRC-003","SRC-014","SRC-018","SRC-V2-026","SRC-V3-051"]},
+    {"entity_id":"ENT-016","entity_type":"wharenui","primary_name":"Tūtāmure","description":"Meeting house at Ōmarumutu marae.","context":"Named after the ancestor Tūtāmure. Dining room is named Hine-i-kauia.","location_information":"Ōmarumutu marae, Ōmarumutu.","source_references":["SRC-014","SRC-023","SRC-V3-044"]},
+    {"entity_id":"ENT-017","entity_type":"wharenui","primary_name":"Muriwai","description":"Meeting house at Ōpape marae.","context":"Named after the ancestress Muriwai.","location_information":"Ōpape marae, Ōpape.","source_references":["SRC-014","SRC-V3-045"]},
+    {"entity_id":"ENT-018","entity_type":"wharenui","primary_name":"Ruamoko","description":"Meeting house at Waiaua marae; Māori Maps reports it opened in 1899.","context":null,"location_information":"Waiaua marae, Waiaua.","source_references":["SRC-014","SRC-016","SRC-V3-046"]},
+    {"entity_id":"ENT-019","entity_type":"wharenui","primary_name":"Te Iringa","description":"Meeting house at Te Rere marae.","context":null,"location_information":"Te Rere marae, Ōpōtiki.","source_references":["SRC-014","SRC-V3-047"]},
+    {"entity_id":"ENT-020","entity_type":"wharenui","primary_name":"Irapuaia","description":"Meeting house at Ōpeke marae.","context":"Dining hall: Te Kurapare.","location_information":"Ōpeke marae, Waioeka.","source_references":["SRC-014","SRC-016","SRC-V3-048"]},
+    {"entity_id":"ENT-021","entity_type":"wharenui","primary_name":"Te Ao Marama","description":"Meeting house at Roimata marae.","context":null,"location_information":"Roimata marae, Kutarere.","source_references":["SRC-014","SRC-V3-049"]},
+    {"entity_id":"ENT-022","entity_type":"wharenui","primary_name":"Te Poho o Tamaterangi","description":"Meeting house at Kutarere marae.","context":"Named after Tamaterangi, connected to Kahungunu.","location_information":"Kutarere marae, Kutarere.","source_references":["SRC-014","SRC-018","SRC-V3-050"]},
+    {"entity_id":"ENT-023","entity_type":"wharenui","primary_name":"Te Poho o Kahungunu","description":"Meeting house at Maromahue marae, built in 1916. Māori Maps uses both “Te Poho o Kahungunui” in its prose and “Te Poho o Kahungunu” in its key information; preserve the profile’s spelling difference.","context":"Includes whakaio of Tūtāmure, his brother Tamataipunoa, and his Ngāti Kahungunu wife Tauheikuri.","location_information":"Maromahue marae, Ōpōtiki.","source_references":["SRC-018","SRC-V3-051"]},
     {"entity_id":"ENT-024","entity_type":"tūpuna","primary_name":"Tarawa","description":"One of the earliest ancestors of Whakatōhea. Arrived from Hawaiki. Eponymous ancestor of Ngāi Tū people, Ngāi Tama, Ngāti Patu, Ngāti Rua, and Ngāti Ngāhere.","context":"According to tradition, he swam to New Zealand and landed at Paerātā, east of the Waiōtahe River. Released two pet fish in a spring that became known as Ōpōtiki-mai-tawhiti.","location_information":"Paerātā; Ōpōtiki.","source_references":["SRC-007","SRC-021","SRC-022"]},
     {"entity_id":"ENT-025","entity_type":"tūpuna","primary_name":"Tautūrangi","description":"Ancestor who arrived on the Nukutere waka, approximately 26 generations before 1900. Founder of Te Wakanui people.","context":"The Nukutere waka made landfall at a rocky cove and was moored to a flat white rock named Te Rangi. Tautūrangi sailed to Te Kōtukutuku and went up the Waiaua Valley to Kapuarangi, where he installed his atua Tamaīwaho.","location_information":"Te Rangi; Waiaua Valley; Kapuarangi.","source_references":["SRC-007","SRC-008","SRC-021"]},
     {"entity_id":"ENT-026","entity_type":"tūpuna","primary_name":"Muriwai","description":"Female ancestor who arrived on the Mataatua waka. Known for her tenacity and stubbornness, from which Whakatōhea derives its name.","context":"Daughter of Wekanui and Irākewa. Her famous words 'kia tū whakatāne au i ahau' gave Whakatāne its name. Her union with Tūtāmure laid the foundation for Whakatōhea.","location_information":"Whakatāne; Ōpōtiki.","source_references":["SRC-003","SRC-006","SRC-021","SRC-022"]},
@@ -281,7 +281,22 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
     {"entity_id":"ENT-V2-050","entity_type":"pā","primary_name":"Te Tarata","description":"Pā where Crown forces attacked Whakatōhea on 5 October 1865. Approximately 35 Whakatōhea warriors were killed and up to 40 wounded. The pā was destroyed and the dead buried in its trenches.","context":"Also referred to as Te Tarata Pā.","location_information":"Ōpōtiki area.","source_references":["SRC-V2-030","SRC-V2-031"]},
     {"entity_id":"ENT-V2-052","entity_type":"maunga","primary_name":"Maungarangi","description":"Mountain associated with Ngāti Ngāhere hapū in some records.","context":"Recorded in a Wikipedia table as the maunga for Ngāti Ngāhere.","location_information":null,"source_references":["SRC-015"]},
     {"entity_id":"ENT-V2-054","entity_type":"organisation","primary_name":"Whakatōhea Raupatu Negotiating Committee","description":"Committee that represented Whakatōhea in negotiations with the Crown in the mid-1990s, leading to the 1996 Deed of Settlement that was not ratified and was terminated in 1998.","context":null,"location_information":null,"source_references":["SRC-V2-033"]},
-    {"entity_id":"ENT-V2-056","entity_type":"organisation","primary_name":"Whakatōhea Kaitiaki Forum","description":"Statutory forum established under the Whakatōhea Claims Settlement Act 2024 as part of natural resources arrangements.","context":null,"location_information":null,"source_references":["SRC-009","SRC-V2-036"]}
+    {"entity_id":"ENT-V2-056","entity_type":"organisation","primary_name":"Whakatōhea Kaitiaki Forum","description":"Statutory forum established under the Whakatōhea Claims Settlement Act 2024 as part of natural resources arrangements.","context":null,"location_information":null,"source_references":["SRC-009","SRC-V2-036"]},
+    {"entity_id":"ENT-V3-057","entity_type":"pā","primary_name":"Te Pahi","description":"Fortified pā of Ngāti Ngāhere, situated at the confluence of the Waiaua River and Te Māpara stream.","context":null,"location_information":null,"source_references":["SRC-V3-052"]},
+    {"entity_id":"ENT-V3-058","entity_type":"wharekai","primary_name":"Hine-i-Kauia","description":"Wharekai associated with Ōmarumutu Marae.","context":null,"location_information":null,"source_references":["SRC-V3-044","SRC-V3-052"]},
+    {"entity_id":"ENT-V3-059","entity_type":"wharekai","primary_name":"Tapairu","description":"Wharekai associated with Ōpape Marae.","context":null,"location_information":null,"source_references":["SRC-V3-045"]},
+    {"entity_id":"ENT-V3-060","entity_type":"wharekai","primary_name":"Te Puritanga","description":"Wharekai associated with Waiaua Marae.","context":null,"location_information":null,"source_references":["SRC-V3-046","SRC-V3-052"]},
+    {"entity_id":"ENT-V3-061","entity_type":"wharekai","primary_name":"Whiripare","description":"Wharekai associated with Terere/Te Rere Marae.","context":null,"location_information":null,"source_references":["SRC-V3-047"]},
+    {"entity_id":"ENT-V3-062","entity_type":"wharekai","primary_name":"Te Kurapare","description":"Wharekai associated with Ōpeke Marae.","context":null,"location_information":null,"source_references":["SRC-V3-048"]},
+    {"entity_id":"ENT-V3-063","entity_type":"wharekai","primary_name":"Umu Tao Noa a Tairongo","description":"Wharekai associated with Roimata Marae. Preferred display spelling supplied by local reviewer; Māori Maps source spelling is retained as a name variant.","context":null,"location_information":null,"source_references":["SRC-V3-049","SRC-V3-053"]},
+    {"entity_id":"ENT-V3-064","entity_type":"wharekai","primary_name":"Ani-i-waho","description":"Wharekai associated with Kutarere Marae.","context":null,"location_information":null,"source_references":["SRC-V3-050"]},
+    {"entity_id":"ENT-V3-065","entity_type":"wharekai","primary_name":"Pouwharekura","description":"Wharekai associated with Maromahue Marae.","context":null,"location_information":null,"source_references":["SRC-V3-051"]},
+    {"entity_id":"ENT-V3-066","entity_type":"awa","primary_name":"Te Māpara stream","description":"Stream named as the other side of the confluence where Te Pahi was situated.","context":null,"location_information":null,"source_references":["SRC-V3-052"]},
+    {"entity_id":"ENT-V3-067","entity_type":"awa","primary_name":"Opepe","description":"Awa listed by Māori Maps as an ancestral connection of Ōpape Marae.","context":null,"location_information":null,"source_references":["SRC-V3-045"]},
+    {"entity_id":"ENT-V3-068","entity_type":"awa","primary_name":"Pakihi","description":"Awa listed by Māori Maps as an ancestral connection of Terere Marae.","context":null,"location_information":null,"source_references":["SRC-V3-047"]},
+    {"entity_id":"ENT-V3-069","entity_type":"maunga","primary_name":"Mātiti","description":"Maunga listed by Māori Maps as an ancestral connection of Ōpeke Marae.","context":null,"location_information":null,"source_references":["SRC-V3-048"]},
+    {"entity_id":"ENT-V3-070","entity_type":"maunga","primary_name":"Ruahema","description":"Maunga listed by Māori Maps as an ancestral connection of Ōpeke Marae.","context":null,"location_information":null,"source_references":["SRC-V3-048"]},
+    {"entity_id":"ENT-V3-071","entity_type":"awa","primary_name":"Kutarere awa","description":"Awa identified by Māori Maps as an ancestral connection of Kutarere Marae; kept distinct from the marae entity Kutarere.","context":null,"location_information":null,"source_references":["SRC-V3-050"]}
   ]
 }
 ```
@@ -290,8 +305,8 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
 
 ```json
 {
-  "version": "3.0",
-  "generated": "2026-12-03",
+  "version": "3.1",
+  "generated": "2026-12-04",
   "relationships": [
     {"relationship_id":"REL-001","subject_entity_id":"ENT-002","relationship_type":"whakapapa_relationship","object_entity_id":"ENT-001","relationship_context":"Ngāti Rua is a recognised hapū of Whakatōhea.","historical_or_temporal_context":"Contemporary recognition; historical presence pre-dates 1952.","relationship_scope":"hapū_of_iwi","source_references":["SRC-001","SRC-003"],"verification_status":"corroborated","dispute_status":"not_disputed"},
     {"relationship_id":"REL-002","subject_entity_id":"ENT-003","relationship_type":"whakapapa_relationship","object_entity_id":"ENT-001","relationship_context":"Ngāi Tamahaua is a recognised hapū of Whakatōhea.","historical_or_temporal_context":"Contemporary recognition.","relationship_scope":"hapū_of_iwi","source_references":["SRC-001","SRC-003"],"verification_status":"corroborated","dispute_status":"not_disputed"},
@@ -300,37 +315,59 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
     {"relationship_id":"REL-005","subject_entity_id":"ENT-006","relationship_type":"whakapapa_relationship","object_entity_id":"ENT-001","relationship_context":"Ngāti Ira is a recognised hapū of Whakatōhea.","historical_or_temporal_context":"Contemporary recognition.","relationship_scope":"hapū_of_iwi","source_references":["SRC-001","SRC-003"],"verification_status":"corroborated","dispute_status":"not_disputed"},
     {"relationship_id":"REL-V2-001","subject_entity_id":"ENT-007","relationship_type":"contested_relationship","object_entity_id":"ENT-001","relationship_context":"Te Ūpokorehe is described in some sources as a hapū of Whakatōhea and in others as an iwi in its own right. The Supreme Court in 2025 declined to determine the question.","historical_or_temporal_context":"Contested since at least the 19th century; unresolved as of 2025.","relationship_scope":"hapū_or_iwi","source_references":["SRC-V2-027","SRC-V2-029"],"verification_status":"disputed","dispute_status":"unresolved"},
     {"relationship_id":"REL-V2-002","subject_entity_id":"ENT-V2-051","relationship_type":"contested_relationship","object_entity_id":"ENT-001","relationship_context":"Ngāti Muriwai is described in some evidence as a seventh hapū of Whakatōhea, but its separate status is contested.","historical_or_temporal_context":"Split from Ngāti Muriwai-a-Rua in the 1870s is referred to in evidence.","relationship_scope":"hapū_or_group","source_references":["SRC-V2-029","SRC-V2-042"],"verification_status":"disputed","dispute_status":"unresolved"},
-    {"relationship_id":"REL-007","subject_entity_id":"ENT-008","relationship_type":"marae_association","object_entity_id":"ENT-002","relationship_context":"Ōmarumutu marae is the principal marae of Ngāti Rua.","historical_or_temporal_context":"Contemporary and historical.","relationship_scope":"principal_hapū","source_references":["SRC-V2-026","SRC-014"],"verification_status":"corroborated","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-008","subject_entity_id":"ENT-009","relationship_type":"marae_association","object_entity_id":"ENT-003","relationship_context":"Ōpape marae is associated with Ngāi Tamahaua.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-014"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-009","subject_entity_id":"ENT-010","relationship_type":"marae_association","object_entity_id":"ENT-004","relationship_context":"Waiaua marae is associated with Ngāti Patumoana.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-014"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-010","subject_entity_id":"ENT-011","relationship_type":"marae_association","object_entity_id":"ENT-005","relationship_context":"Te Rere marae is associated with Ngāti Ngāhere.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-014"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-011","subject_entity_id":"ENT-012","relationship_type":"marae_association","object_entity_id":"ENT-006","relationship_context":"Ōpeke marae is associated with Ngāti Ira.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-014"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-014","subject_entity_id":"ENT-016","relationship_type":"wharenui_of_marae","object_entity_id":"ENT-008","relationship_context":"Tūtāmure is the meeting house at Ōmarumutu marae.","historical_or_temporal_context":null,"relationship_scope":"wharenui_marae","source_references":["SRC-014","SRC-023"],"verification_status":"corroborated","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-015","subject_entity_id":"ENT-017","relationship_type":"wharenui_of_marae","object_entity_id":"ENT-009","relationship_context":"Muriwai is the meeting house at Ōpape marae.","historical_or_temporal_context":null,"relationship_scope":"wharenui_marae","source_references":["SRC-014"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-016","subject_entity_id":"ENT-018","relationship_type":"wharenui_of_marae","object_entity_id":"ENT-010","relationship_context":"Ruamoko is the meeting house at Waiaua marae.","historical_or_temporal_context":null,"relationship_scope":"wharenui_marae","source_references":["SRC-014","SRC-016"],"verification_status":"corroborated","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-017","subject_entity_id":"ENT-023","relationship_type":"wharenui_of_marae","object_entity_id":"ENT-015","relationship_context":"Te Poho o Kahungunu is the meeting house at Maromahue marae.","historical_or_temporal_context":null,"relationship_scope":"wharenui_marae","source_references":["SRC-018"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-007","subject_entity_id":"ENT-008","relationship_type":"marae_association","object_entity_id":"ENT-002","relationship_context":"Ōmarumutu marae is the principal marae of Ngāti Rua.","historical_or_temporal_context":"Contemporary and historical.","relationship_scope":"principal_hapū","source_references":["SRC-V2-026","SRC-014","SRC-V3-044"],"verification_status":"corroborated","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-008","subject_entity_id":"ENT-009","relationship_type":"marae_association","object_entity_id":"ENT-003","relationship_context":"Ōpape marae is associated with Ngāi Tamahaua.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-014","SRC-V3-045"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-009","subject_entity_id":"ENT-010","relationship_type":"marae_association","object_entity_id":"ENT-004","relationship_context":"Waiaua marae is associated with Ngāti Patumoana.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-014","SRC-V3-046"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-010","subject_entity_id":"ENT-011","relationship_type":"marae_association","object_entity_id":"ENT-005","relationship_context":"Te Rere marae is associated with Ngāti Ngāhere.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-014","SRC-V3-047"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-011","subject_entity_id":"ENT-012","relationship_type":"marae_association","object_entity_id":"ENT-006","relationship_context":"Ōpeke marae is associated with Ngāti Ira.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-014","SRC-V3-048"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-014","subject_entity_id":"ENT-016","relationship_type":"wharenui_of_marae","object_entity_id":"ENT-008","relationship_context":"Tūtāmure is the meeting house at Ōmarumutu marae.","historical_or_temporal_context":null,"relationship_scope":"wharenui_marae","source_references":["SRC-014","SRC-023","SRC-V3-044"],"verification_status":"corroborated","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-015","subject_entity_id":"ENT-017","relationship_type":"wharenui_of_marae","object_entity_id":"ENT-009","relationship_context":"Muriwai is the meeting house at Ōpape marae.","historical_or_temporal_context":null,"relationship_scope":"wharenui_marae","source_references":["SRC-014","SRC-V3-045"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-016","subject_entity_id":"ENT-018","relationship_type":"wharenui_of_marae","object_entity_id":"ENT-010","relationship_context":"Ruamoko is the meeting house at Waiaua marae.","historical_or_temporal_context":null,"relationship_scope":"wharenui_marae","source_references":["SRC-014","SRC-016","SRC-V3-046"],"verification_status":"corroborated","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-017","subject_entity_id":"ENT-023","relationship_type":"wharenui_of_marae","object_entity_id":"ENT-015","relationship_context":"Te Poho o Kahungunu is the meeting house at Maromahue marae.","historical_or_temporal_context":null,"relationship_scope":"wharenui_marae","source_references":["SRC-018","SRC-V3-051"],"verification_status":"source_supported","dispute_status":"not_disputed"},
     {"relationship_id":"REL-018","subject_entity_id":"ENT-026","relationship_type":"whakapapa_relationship","object_entity_id":"ENT-001","relationship_context":"Muriwai is a central ancestress of Whakatōhea.","historical_or_temporal_context":null,"relationship_scope":"tūpuna_of_iwi","source_references":["SRC-006","SRC-021"],"verification_status":"corroborated","dispute_status":"not_disputed"},
     {"relationship_id":"REL-019","subject_entity_id":"ENT-027","relationship_type":"whakapapa_relationship","object_entity_id":"ENT-001","relationship_context":"Tūtāmure is a central ancestor of Whakatōhea.","historical_or_temporal_context":null,"relationship_scope":"tūpuna_of_iwi","source_references":["SRC-006","SRC-021"],"verification_status":"corroborated","dispute_status":"not_disputed"},
     {"relationship_id":"REL-020","subject_entity_id":"ENT-024","relationship_type":"whakapapa_relationship","object_entity_id":"ENT-001","relationship_context":"Tarawa is one of the earliest ancestors of Whakatōhea.","historical_or_temporal_context":null,"relationship_scope":"tūpuna_of_iwi","source_references":["SRC-021","SRC-022"],"verification_status":"corroborated","dispute_status":"not_disputed"},
     {"relationship_id":"REL-021","subject_entity_id":"ENT-025","relationship_type":"whakapapa_relationship","object_entity_id":"ENT-001","relationship_context":"Tautūrangi arrived on the Nukutere waka and is an ancestor of Whakatōhea.","historical_or_temporal_context":null,"relationship_scope":"tūpuna_of_iwi","source_references":["SRC-021","SRC-022"],"verification_status":"corroborated","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-003","subject_entity_id":"ENT-013","relationship_type":"marae_association","object_entity_id":"ENT-007","relationship_context":"Roimata marae is associated with Te Ūpokorehe.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-V2-026"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-004","subject_entity_id":"ENT-014","relationship_type":"marae_association","object_entity_id":"ENT-007","relationship_context":"Kutarere marae is associated with Te Ūpokorehe.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-V2-026"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-005","subject_entity_id":"ENT-015","relationship_type":"marae_association","object_entity_id":"ENT-007","relationship_context":"Maromahue marae is associated with Te Ūpokorehe.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-V2-026","SRC-018"],"verification_status":"corroborated","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-006","subject_entity_id":"ENT-013","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-044","relationship_context":"Hiwarau is the maunga associated with Roimata marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_maunga","source_references":["SRC-V2-026"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-007","subject_entity_id":"ENT-014","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-045","relationship_context":"Tirotirowhitu is the maunga associated with Kutarere marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_maunga","source_references":["SRC-V2-026"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-008","subject_entity_id":"ENT-015","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-046","relationship_context":"Pukenui-o-raho is the maunga associated with Maromahue marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_maunga","source_references":["SRC-V2-026"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-009","subject_entity_id":"ENT-008","relationship_type":"geographic_relationship","object_entity_id":"ENT-028","relationship_context":"Mākeo is the maunga associated with Ōmarumutu marae and Ngāti Rua in pepeha.","historical_or_temporal_context":"Contemporary and historical pepeha.","relationship_scope":"marae_maunga","source_references":["SRC-V2-026","SRC-024"],"verification_status":"corroborated","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-003","subject_entity_id":"ENT-013","relationship_type":"marae_association","object_entity_id":"ENT-007","relationship_context":"Roimata marae is associated with Te Ūpokorehe.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-V2-026","SRC-V3-049"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-004","subject_entity_id":"ENT-014","relationship_type":"marae_association","object_entity_id":"ENT-007","relationship_context":"Kutarere marae is associated with Te Ūpokorehe.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-V2-026","SRC-V3-050"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-005","subject_entity_id":"ENT-015","relationship_type":"marae_association","object_entity_id":"ENT-007","relationship_context":"Maromahue marae is associated with Te Ūpokorehe.","historical_or_temporal_context":"Contemporary.","relationship_scope":"principal_hapū","source_references":["SRC-V2-026","SRC-018","SRC-V3-051"],"verification_status":"corroborated","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-006","subject_entity_id":"ENT-013","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-044","relationship_context":"Hiwarau is the maunga associated with Roimata marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_maunga","source_references":["SRC-V2-026","SRC-V3-049"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-007","subject_entity_id":"ENT-014","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-045","relationship_context":"Tirotirowhitu is the maunga associated with Kutarere marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_maunga","source_references":["SRC-V2-026","SRC-V3-050"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-008","subject_entity_id":"ENT-015","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-046","relationship_context":"Pukenui-o-raho is the maunga associated with Maromahue marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_maunga","source_references":["SRC-V2-026","SRC-V3-051"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-009","subject_entity_id":"ENT-008","relationship_type":"geographic_relationship","object_entity_id":"ENT-028","relationship_context":"Mākeo is the maunga associated with Ōmarumutu marae and Ngāti Rua in pepeha.","historical_or_temporal_context":"Contemporary and historical pepeha.","relationship_scope":"marae_maunga","source_references":["SRC-V2-026","SRC-024","SRC-V3-044"],"verification_status":"corroborated","dispute_status":"not_disputed"},
     {"relationship_id":"REL-V2-010","subject_entity_id":"ENT-029","relationship_type":"geographic_relationship","object_entity_id":"ENT-003","relationship_context":"Tarakeha is recorded as the maunga for Ngāi Tamahaua.","historical_or_temporal_context":null,"relationship_scope":"hapū_maunga","source_references":["SRC-015"],"verification_status":"source_identified","dispute_status":"not_disputed"},
     {"relationship_id":"REL-V2-011","subject_entity_id":"ENT-V2-052","relationship_type":"geographic_relationship","object_entity_id":"ENT-005","relationship_context":"Maungarangi is recorded as the maunga for Ngāti Ngāhere.","historical_or_temporal_context":null,"relationship_scope":"hapū_maunga","source_references":["SRC-015"],"verification_status":"source_identified","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-012","subject_entity_id":"ENT-013","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-047","relationship_context":"Te Karaka is the awa associated with Roimata marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_awa","source_references":["SRC-V2-026"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-013","subject_entity_id":"ENT-013","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-049","relationship_context":"Tairongo is the moana associated with Roimata marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_moana","source_references":["SRC-V2-026"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-V2-014","subject_entity_id":"ENT-015","relationship_type":"geographic_relationship","object_entity_id":"ENT-033","relationship_context":"Waiotahe is the awa associated with Maromahue marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_awa","source_references":["SRC-V2-026"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-012","subject_entity_id":"ENT-013","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-047","relationship_context":"Te Karaka is the awa associated with Roimata marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_awa","source_references":["SRC-V2-026","SRC-V3-049"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-013","subject_entity_id":"ENT-013","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-049","relationship_context":"Tairongo is the moana associated with Roimata marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_moana","source_references":["SRC-V2-026","SRC-V3-049"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V2-014","subject_entity_id":"ENT-015","relationship_type":"geographic_relationship","object_entity_id":"ENT-033","relationship_context":"Waiotahe is the awa associated with Maromahue marae.","historical_or_temporal_context":"Contemporary ancestral association.","relationship_scope":"marae_awa","source_references":["SRC-V2-026","SRC-V3-051"],"verification_status":"source_supported","dispute_status":"not_disputed"},
     {"relationship_id":"REL-V2-015","subject_entity_id":"ENT-V2-050","relationship_type":"historical_interaction","object_entity_id":"ENT-001","relationship_context":"Te Tarata pā was attacked by Crown forces on 5 October 1865; Whakatōhea defended it.","historical_or_temporal_context":"5 October 1865.","relationship_scope":"battle_site","source_references":["SRC-V2-030"],"verification_status":"corroborated","dispute_status":"not_disputed"},
     {"relationship_id":"REL-024","subject_entity_id":"ENT-030","relationship_type":"geographic_relationship","object_entity_id":"ENT-004","relationship_context":"Waiaua River is associated with Ngāti Patumoana.","historical_or_temporal_context":null,"relationship_scope":"awa_hapū","source_references":["SRC-024"],"verification_status":"source_supported","dispute_status":"not_disputed"},
     {"relationship_id":"REL-025","subject_entity_id":"ENT-031","relationship_type":"geographic_relationship","object_entity_id":"ENT-006","relationship_context":"Waiōweka River is closely associated with Ngāti Ira hapū.","historical_or_temporal_context":null,"relationship_scope":"awa_hapū","source_references":["SRC-021"],"verification_status":"source_supported","dispute_status":"not_disputed"},
     {"relationship_id":"REL-026","subject_entity_id":"ENT-039","relationship_type":"governance_relationship","object_entity_id":"ENT-001","relationship_context":"Te Tāwharau o Te Whakatōhea Trust is the post-settlement governance entity for Whakatōhea.","historical_or_temporal_context":"2023–present.","relationship_scope":"PSGE","source_references":["SRC-017","SRC-V2-037"],"verification_status":"corroborated","dispute_status":"not_disputed"},
     {"relationship_id":"REL-027","subject_entity_id":"ENT-040","relationship_type":"statutory_relationship","object_entity_id":"ENT-001","relationship_context":"Te Tauwharau o te Whakatōhea is the mandated iwi organisation and iwi authority for RMA purposes.","historical_or_temporal_context":"Current.","relationship_scope":"iwi_authority","source_references":["SRC-017"],"verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"relationship_id":"REL-028","subject_entity_id":"ENT-041","relationship_type":"governance_relationship","object_entity_id":"ENT-039","relationship_context":"The Whakatōhea Māori Trust Board's assets, liabilities, functions and people transitioned into Te Tāwharau o Te Whakatōhea.","historical_or_temporal_context":"Transition completed 2024.","relationship_scope":"predecessor_successor","source_references":["SRC-017","SRC-V2-037"],"verification_status":"corroborated","dispute_status":"not_disputed"}
+    {"relationship_id":"REL-028","subject_entity_id":"ENT-041","relationship_type":"governance_relationship","object_entity_id":"ENT-039","relationship_context":"The Whakatōhea Māori Trust Board's assets, liabilities, functions and people transitioned into Te Tāwharau o Te Whakatōhea.","historical_or_temporal_context":"Transition completed 2024.","relationship_scope":"predecessor_successor","source_references":["SRC-017","SRC-V2-037"],"verification_status":"corroborated","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-001","subject_entity_id":"ENT-008","relationship_type":"geographic_relationship","object_entity_id":"ENT-030","relationship_context":"Ōmarumutu Marae records Waiaua as its awa.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_awa","source_references":["SRC-V3-044","SRC-V3-052"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-002","subject_entity_id":"ENT-009","relationship_type":"geographic_relationship","object_entity_id":"ENT-029","relationship_context":"Ōpape Marae records Tarakeha as its maunga.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_maunga","source_references":["SRC-V3-045"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-003","subject_entity_id":"ENT-009","relationship_type":"geographic_relationship","object_entity_id":"ENT-V3-067","relationship_context":"Ōpape Marae records Opepe as its awa.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_awa","source_references":["SRC-V3-045"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-004","subject_entity_id":"ENT-010","relationship_type":"geographic_relationship","object_entity_id":"ENT-028","relationship_context":"Waiaua Marae records Mākeo as its maunga.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_maunga","source_references":["SRC-V3-046","SRC-V3-052"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-005","subject_entity_id":"ENT-010","relationship_type":"geographic_relationship","object_entity_id":"ENT-030","relationship_context":"Waiaua Marae records Waiaua as its awa.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_awa","source_references":["SRC-V3-046","SRC-V3-052"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-006","subject_entity_id":"ENT-011","relationship_type":"geographic_relationship","object_entity_id":"ENT-V2-052","relationship_context":"Terere Marae records Maungarangi as its maunga.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_maunga","source_references":["SRC-V3-047"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-007","subject_entity_id":"ENT-011","relationship_type":"geographic_relationship","object_entity_id":"ENT-032","relationship_context":"Terere Marae records Ōtara as an awa.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_awa","source_references":["SRC-V3-047"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-008","subject_entity_id":"ENT-011","relationship_type":"geographic_relationship","object_entity_id":"ENT-V3-068","relationship_context":"Terere Marae records Pakihi as an awa.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_awa","source_references":["SRC-V3-047"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-009","subject_entity_id":"ENT-012","relationship_type":"geographic_relationship","object_entity_id":"ENT-V3-069","relationship_context":"Ōpeke Marae records Mātiti as a maunga.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_maunga","source_references":["SRC-V3-048"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-010","subject_entity_id":"ENT-012","relationship_type":"geographic_relationship","object_entity_id":"ENT-V3-070","relationship_context":"Ōpeke Marae records Ruahema as a maunga.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_maunga","source_references":["SRC-V3-048"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-011","subject_entity_id":"ENT-012","relationship_type":"geographic_relationship","object_entity_id":"ENT-031","relationship_context":"Ōpeke Marae records Te Awa a Tamatea, also called Waioweka, as its awa.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_awa","source_references":["SRC-V3-048"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-012","subject_entity_id":"ENT-014","relationship_type":"geographic_relationship","object_entity_id":"ENT-V3-071","relationship_context":"Kutarere Marae records the Kutarere awa as an ancestral connection.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_awa","source_references":["SRC-V3-050"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-013","subject_entity_id":"ENT-V3-057","relationship_type":"geographic_relationship","object_entity_id":"ENT-030","relationship_context":"Te Pahi was situated at the confluence of the Waiaua River and Te Māpara stream.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"pā_location_confluence","source_references":["SRC-V3-052"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-014","subject_entity_id":"ENT-V3-057","relationship_type":"geographic_relationship","object_entity_id":"ENT-V3-066","relationship_context":"Te Pahi was situated at the confluence of the Waiaua River and Te Māpara stream.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"pā_location_confluence","source_references":["SRC-V3-052"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-015","subject_entity_id":"ENT-V3-058","relationship_type":"wharekai_of_marae","object_entity_id":"ENT-008","relationship_context":"Hine-i-Kauia is the wharekai at Ōmarumutu Marae.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_building","source_references":["SRC-V3-044","SRC-V3-052"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-016","subject_entity_id":"ENT-V3-059","relationship_type":"wharekai_of_marae","object_entity_id":"ENT-009","relationship_context":"Tapairu is the wharekai at Ōpape Marae.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_building","source_references":["SRC-V3-045"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-017","subject_entity_id":"ENT-V3-060","relationship_type":"wharekai_of_marae","object_entity_id":"ENT-010","relationship_context":"Te Puritanga is the wharekai at Waiaua Marae.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_building","source_references":["SRC-V3-046","SRC-V3-052"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-018","subject_entity_id":"ENT-V3-061","relationship_type":"wharekai_of_marae","object_entity_id":"ENT-011","relationship_context":"Whiripare is the wharekai at Terere Marae.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_building","source_references":["SRC-V3-047"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-019","subject_entity_id":"ENT-V3-062","relationship_type":"wharekai_of_marae","object_entity_id":"ENT-012","relationship_context":"Te Kurapare is the wharekai at Ōpeke Marae.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_building","source_references":["SRC-V3-048"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-020","subject_entity_id":"ENT-V3-063","relationship_type":"wharekai_of_marae","object_entity_id":"ENT-013","relationship_context":"Umu Tao Noa a Tairongo is the wharekai at Roimata Marae; this is the locally supplied preferred spelling.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_building","source_references":["SRC-V3-049","SRC-V3-053"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-021","subject_entity_id":"ENT-V3-064","relationship_type":"wharekai_of_marae","object_entity_id":"ENT-014","relationship_context":"Ani-i-waho is the wharekai at Kutarere Marae.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_building","source_references":["SRC-V3-050"],"verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"relationship_id":"REL-V3-022","subject_entity_id":"ENT-V3-065","relationship_type":"wharekai_of_marae","object_entity_id":"ENT-015","relationship_context":"Pouwharekura is the wharekai at Maromahue Marae.","historical_or_temporal_context":"Current marae profile information, except Te Pahi location attributed to the settlement schedule.","relationship_scope":"marae_building","source_references":["SRC-V3-051"],"verification_status":"source_supported","dispute_status":"not_disputed"}
   ]
 }
 ```
@@ -339,14 +376,14 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
 
 ```json
 {
-  "version": "3.0",
-  "generated": "2026-12-03",
+  "version": "3.1",
+  "generated": "2026-12-04",
   "assertions": [
     {"assertion_id":"AST-001","subject_entity_id":"ENT-001","field_or_relationship":"contemporary_hapū_list","source_specific_statement":"There are six recognised hapū of Whakatōhea: Ngāti Rua, Ngāi Tamahaua, Ngāti Patumoana, Ngāti Ngāhere, Ngāti Ira, and Upokorehe.","source_id":"SRC-001","evidence_location":"Section 4.1","claimant_or_perspective":"Waitangi Tribunal","temporal_context":"Contemporary (as at 2022)","geographic_scope":"Whakatōhea rohe","verification_status":"corroborated","dispute_status":"Inclusion of Te Ūpokorehe is disputed (see AST-V2-003)."},
     {"assertion_id":"AST-002","subject_entity_id":"ENT-001","field_or_relationship":"contemporary_hapū_list","source_specific_statement":"Whakatōhea comprises six hapū: Ngāi Tamahaua, Ngāti Ira, Ngāti Ngahere, Ngāti Patumoana, Ngāti Ruatākena, and Ūpokorehe.","source_id":"SRC-004","evidence_location":null,"claimant_or_perspective":"New Zealand Parliament (Dana Kirkpatrick)","temporal_context":"2024","geographic_scope":"Whakatōhea rohe","verification_status":"source_supported","dispute_status":"Inclusion of Te Ūpokorehe is disputed."},
     {"assertion_id":"AST-003","subject_entity_id":"ENT-001","field_or_relationship":"marae_list","source_specific_statement":"The following eight marae are active and functional: Ōmarumutu, Ōpape, Waiaua, Terere, Opeke, Roimata, Kutarere, and Maromahue.","source_id":"SRC-003","evidence_location":"Sections 4.1, 4.2","claimant_or_perspective":"Waitangi Tribunal","temporal_context":"2022–present","geographic_scope":"Whakatōhea rohe","verification_status":"corroborated","dispute_status":"not_disputed"},
-    {"assertion_id":"AST-004","subject_entity_id":"ENT-008","field_or_relationship":"wharenui","source_specific_statement":"The ancestral house at Ōmarumutu marae is named Tūtāmure and the dining room is named Hine-i-kauia.","source_id":"SRC-023","evidence_location":null,"claimant_or_perspective":"Wikipedia (secondary lead)","temporal_context":null,"geographic_scope":"Ōmarumutu","verification_status":"source_recorded_unverified","dispute_status":"not_disputed"},
-    {"assertion_id":"AST-005","subject_entity_id":"ENT-010","field_or_relationship":"wharenui","source_specific_statement":"Waiaua Marae includes the Ruamoko meeting house, opened in 1899.","source_id":"SRC-016","evidence_location":"Marae section","claimant_or_perspective":"Wikipedia (secondary lead)","temporal_context":"1899–present","geographic_scope":"Waiaua","verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"assertion_id":"AST-004","subject_entity_id":"ENT-008","field_or_relationship":"marae_buildings","source_specific_statement":"Māori Maps identifies Tūtāmure as Ōmarumutu’s wharenui and Hine-i-Kauia as its wharekai.","source_id":"SRC-V3-044","evidence_location":"Marae profile description and key information","claimant_or_perspective":"Māori Maps","temporal_context":"Current profile","geographic_scope":"Ōmarumutu","verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"assertion_id":"AST-005","subject_entity_id":"ENT-010","field_or_relationship":"wharenui","source_specific_statement":"Māori Maps identifies Ruamoko as Waiaua Marae’s wharenui and states it opened in 1899.","source_id":"SRC-V3-046","evidence_location":"Marae profile description","claimant_or_perspective":"Māori Maps","temporal_context":"1899–present","geographic_scope":"Waiaua","verification_status":"source_supported","dispute_status":"not_disputed"},
     {"assertion_id":"AST-006","subject_entity_id":"ENT-015","field_or_relationship":"wharenui","source_specific_statement":"The present wharenui at Maromahue, Te Poho o Kahungunu, was built in 1916. Known builders were Kohiti, Hortiu, Rewiata, and Tikoko Haunui Tamaiti.","source_id":"SRC-018","evidence_location":"Maromahue marae","claimant_or_perspective":"Māori Maps","temporal_context":"1916–present","geographic_scope":"Maromahue","verification_status":"source_supported","dispute_status":"not_disputed"},
     {"assertion_id":"AST-007","subject_entity_id":"ENT-026","field_or_relationship":"whakapapa","source_specific_statement":"Muriwai arrived on the Mataatua waka. Her famous words 'kia tū whakatāne au i ahau' gave Whakatāne its name.","source_id":"SRC-006","evidence_location":"Sections 3.1.1–3.1.7","claimant_or_perspective":"Waitangi Tribunal","temporal_context":null,"geographic_scope":"Whakatāne; Ōpōtiki","verification_status":"corroborated","dispute_status":"not_disputed"},
     {"assertion_id":"AST-008","subject_entity_id":"ENT-027","field_or_relationship":"whakapapa","source_specific_statement":"The union between Tūtāmure and Hineīkauia laid the foundation for the iwi of Whakatōhea on the mana whenua of Te Panenehu and the mana ariki of the Mātaatua waka.","source_id":"SRC-006","evidence_location":"Sections 3.1.1–3.1.7","claimant_or_perspective":"Waitangi Tribunal","temporal_context":null,"geographic_scope":"Whakatōhea","verification_status":"corroborated","dispute_status":"not_disputed"},
@@ -366,7 +403,9 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
     {"assertion_id":"AST-V2-011","subject_entity_id":"ENT-001","field_or_relationship":"2024_act","source_specific_statement":"The Whakatōhea Claims Settlement Act 2024 gives effect to the deed. It establishes the Whakatōhea Kaitiaki Forum and provides for governance reorganisation. The settlement includes reservation of 5,000 hectares of marine space for aquaculture and $100 million redress.","source_id":"SRC-V2-036","evidence_location":"Beehive media release","claimant_or_perspective":"New Zealand Government","temporal_context":"2024","geographic_scope":"Whakatōhea","verification_status":"corroborated","dispute_status":"not_disputed"},
     {"assertion_id":"AST-V2-012","subject_entity_id":"ENT-041","field_or_relationship":"establishment","source_specific_statement":"The Whakatōhea Māori Trust Board was established in 1952 under the Maori Purposes Act 1949 (Section 26). The inaugural meeting was held at Te Rere on 26 March 1950, with 12 members elected, two to represent each of the six hapū.","source_id":"SRC-V2-038","evidence_location":"Sections 10.1 and 10.3","claimant_or_perspective":"Waitangi Tribunal","temporal_context":"1949–1952","geographic_scope":"Whakatōhea","verification_status":"corroborated","dispute_status":"not_disputed"},
     {"assertion_id":"AST-V2-013","subject_entity_id":"ENT-007","field_or_relationship":"marae_associations","source_specific_statement":"Te Ūpokorehe are associated with five marae: Turangapikitoi, Rongopopoia, Maromahue (also known as Waiotae), Kutarere and Roimata. Only Maromahue, Kutarere and Roimata are still in use today.","source_id":"SRC-V2-039","evidence_location":"Section on Te Upokorehe","claimant_or_perspective":"Waitangi Tribunal document","temporal_context":"Contemporary","geographic_scope":"Ōhiwa / Waiotahe","verification_status":"source_supported","dispute_status":"not_disputed"},
-    {"assertion_id":"AST-V2-014","subject_entity_id":"ENT-034","field_or_relationship":"kaitiakitanga","source_specific_statement":"Te Ūpokorehe submitted that they have the mana in relation to Ōhiwa, based on the exercise of kaitiakitanga day in and day out, historically and currently. Other applicants acknowledged the special position of Te Ūpokorehe within Ōhiwa but did not accept exclusive rights.","source_id":"SRC-V2-027","evidence_location":"Paragraphs [183]–[185]","claimant_or_perspective":"Te Ūpokorehe / Supreme Court","temporal_context":"2025","geographic_scope":"Ōhiwa Harbour","verification_status":"disputed","dispute_status":"Exclusivity disputed by other hapū."}
+    {"assertion_id":"AST-V2-014","subject_entity_id":"ENT-034","field_or_relationship":"kaitiakitanga","source_specific_statement":"Te Ūpokorehe submitted that they have the mana in relation to Ōhiwa, based on the exercise of kaitiakitanga day in and day out, historically and currently. Other applicants acknowledged the special position of Te Ūpokorehe within Ōhiwa but did not accept exclusive rights.","source_id":"SRC-V2-027","evidence_location":"Paragraphs [183]–[185]","claimant_or_perspective":"Te Ūpokorehe / Supreme Court","temporal_context":"2025","geographic_scope":"Ōhiwa Harbour","verification_status":"disputed","dispute_status":"Exclusivity disputed by other hapū."},
+    {"assertion_id":"AST-V3-001","subject_entity_id":"ENT-V3-057","field_or_relationship":"location_and_association","source_specific_statement":"Te Pahi was a fortified pā of Ngāti Ngāhere situated at the confluence of the Waiaua River and Te Māpara stream.","source_id":"SRC-V3-052","evidence_location":"PDF p. 8, Waiaua statement of association","claimant_or_perspective":"Whakatōhea settlement schedule","temporal_context":"Historical site; date not specified in this passage","geographic_scope":"Waiaua River–Te Māpara confluence","verification_status":"source_supported","dispute_status":"not_disputed"},
+    {"assertion_id":"AST-V3-002","subject_entity_id":"ENT-V3-063","field_or_relationship":"preferred_display_spelling","source_specific_statement":"The local reviewer requests “Umu Tao Noa a Tairongo” as the preferred display spelling for the Roimata wharekai. Māori Maps’ profile spelling, “Te Umutao Noa a Tairongo”, is retained as a source variant.","source_id":"SRC-V3-053","evidence_location":"User-provided correction in this review","claimant_or_perspective":"Local reviewer","temporal_context":"Current preferred display form","geographic_scope":"Roimata Marae","verification_status":"community_supplied_preferred_spelling","dispute_status":"source_spelling_retained"}
   ]
 }
 ```
@@ -375,21 +414,27 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
 
 ```json
 {
-  "version": "3.0",
-  "generated": "2026-12-03",
+  "version": "3.1",
+  "generated": "2026-12-04",
   "name_variants": [
     {"variant_id":"NV-001","associated_entity_id":"ENT-002","recorded_name":"Ngāti Ruatākena","variant_type":"contemporary_equivalent","historical_context":"Used in 2024 parliamentary statement and Te Ara. Descended from Ruatakena.","source_id":"SRC-004"},
     {"variant_id":"NV-002","associated_entity_id":"ENT-003","recorded_name":"Ngāi Tama","variant_type":"abbreviation","historical_context":"Abbreviated form of Ngāi Tamahaua.","source_id":"SRC-014"},
-    {"variant_id":"NV-003","associated_entity_id":"ENT-004","recorded_name":"Ngāti Patu","variant_type":"abbreviation","historical_context":"Abbreviated form of Ngāti Patumoana.","source_id":"SRC-014"},
+    {"variant_id":"NV-003","associated_entity_id":"ENT-004","recorded_name":"Ngāti Patu","variant_type":"source_listed_short_form","historical_context":"Māori Maps lists the Waiaua hapū as “Ngāti Patumoana (Ngāti Patu)”. This short form is scoped to this Whakatōhea hapū; a same or similar name elsewhere does not establish shared identity or affiliation.","source_id":"SRC-V3-046"},
     {"variant_id":"NV-004","associated_entity_id":"ENT-007","recorded_name":"Te Ūpokorehe","variant_type":"orthographic_variant","historical_context":"Used in 2024 parliamentary statement and Te Ara. Also written Upokorehe.","source_id":"SRC-004"},
-    {"variant_id":"NV-005","associated_entity_id":"ENT-011","recorded_name":"Terere","variant_type":"orthographic_variant","historical_context":"Used in Te Kāhui Māngai table.","source_id":"SRC-014"},
-    {"variant_id":"NV-006","associated_entity_id":"ENT-012","recorded_name":"Opekerau / Waioeka","variant_type":"alternative_name","historical_context":"Recorded in Te Kāhui Māngai table for Ōpeke marae.","source_id":"SRC-014"},
+    {"variant_id":"NV-005","associated_entity_id":"ENT-011","recorded_name":"Terere","variant_type":"orthographic_variant","historical_context":"Te Kāhui Māngai records the form Terere. The user confirms Terere and Te Rere refer to the same marae; Māori Maps uses Terere and its address is on Te Rere Pā Road.","source_id":"SRC-014"},
+    {"variant_id":"NV-006","associated_entity_id":"ENT-012","recorded_name":"Ōpekerau / Waioeka / Waioweka","variant_type":"alternative_name","historical_context":"Alternate names listed for Ōpeke Marae by Māori Maps.","source_id":"SRC-V3-048"},
     {"variant_id":"NV-007","associated_entity_id":"ENT-001","recorded_name":"Te Whakatōhea","variant_type":"orthographic_variant","historical_context":"Commonly used with the definite article 'Te'.","source_id":"SRC-005"},
     {"variant_id":"NV-V2-001","associated_entity_id":"ENT-027","recorded_name":"Tutamure","variant_type":"historical_spelling","historical_context":"Used in some Waitangi Tribunal documents without macrons.","source_id":"SRC-006"},
     {"variant_id":"NV-V2-002","associated_entity_id":"ENT-V2-045","recorded_name":"Tirotirowhetu","variant_type":"orthographic_variant","historical_context":"Used in Waitangi Tribunal evidence; likely same maunga as Tirotirowhitu.","source_id":"SRC-V2-039"},
     {"variant_id":"NV-V2-003","associated_entity_id":"ENT-V2-051","recorded_name":"Ngāti Muriwai-a-Rua","variant_type":"historical_name","historical_context":"Refers to the group before the 1870s split referred to in evidence.","source_id":"SRC-V2-042"},
     {"variant_id":"NV-V2-004","associated_entity_id":"ENT-V2-050","recorded_name":"Te Tarata Pā","variant_type":"full_form","historical_context":"Full name of the pā attacked in October 1865.","source_id":"SRC-V2-030"},
-    {"variant_id":"NV-V3-001","associated_entity_id":"ENT-011","recorded_name":"Te Rere","variant_type":"macron_form","historical_context":"Macronned form of the marae name; V1 NV-005 recorded only the TKM form 'Terere'. Both forms retained.","source_id":"SRC-003"}
+    {"variant_id":"NV-V3-001","associated_entity_id":"ENT-011","recorded_name":"Te Rere","variant_type":"locally_confirmed_name_variant","historical_context":"The user confirms Te Rere and Terere are names for the same marae. Māori Maps lists the marae as Terere and gives its address as Te Rere Pā Road.","source_id":"SRC-V3-053"},
+    {"variant_id":"NV-V3-002","associated_entity_id":"ENT-V3-063","recorded_name":"Te Umutao Noa a Tairongo","variant_type":"source_spelling","historical_context":"Māori Maps displays this spelling for Roimata Marae’s wharekai; the locally supplied preferred display spelling is Umu Tao Noa a Tairongo.","source_id":"SRC-V3-049"},
+    {"variant_id":"NV-V3-003","associated_entity_id":"ENT-031","recorded_name":"Te Awa a Tamatea","variant_type":"alternative_name","historical_context":"Māori Maps’ Ōpeke profile names the awa Te Awa a Tamatea and says it is also Waioweka; retain source wording alongside the existing Waiōweka River record.","source_id":"SRC-V3-048"},
+    {"variant_id":"NV-V3-004","associated_entity_id":"ENT-031","recorded_name":"Waioweka","variant_type":"source_spelling","historical_context":"Macronless form used in the Ōpeke Marae profile for the awa also identified there as Te Awa a Tamatea.","source_id":"SRC-V3-048"},
+    {"variant_id":"NV-V3-005","associated_entity_id":"ENT-023","recorded_name":"Te Poho o Kahungunui","variant_type":"source_spelling_conflict","historical_context":"Maromahue’s Māori Maps profile uses “Te Poho o Kahungunui” in the prose and “Te Poho o Kahungunu” in key information; preserve both as profile forms pending local confirmation.","source_id":"SRC-V3-051"},
+    {"variant_id":"NV-V3-006","associated_entity_id":"ENT-033","recorded_name":"Waiotahi","variant_type":"source_spelling_conflict","historical_context":"Maromahue’s Māori Maps profile calls the associated awa Waiotahe in prose and Waiotahi in key information. Preserve the discrepancy without treating the spellings as confirmed aliases.","source_id":"SRC-V3-051"},
+    {"variant_id":"NV-V3-007","associated_entity_id":"ENT-011","recorded_name":"Terere Moari","variant_type":"profile_recorded_name","historical_context":"Māori Maps' profile prose calls the marae Terere and gives “Terere Moari” as a further form. Keep it attached to the Terere/Te Rere marae record, with the user's confirmation that Terere and Te Rere refer to the same marae.","source_id":"SRC-V3-047"}
   ]
 }
 ```
@@ -424,8 +469,8 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
 
 ```json
 {
-  "version": "3.0",
-  "generated": "2026-12-03",
+  "version": "3.1",
+  "generated": "2026-12-04",
   "sources": [
     {"source_id":"SRC-001","full_title":"Wai 1750, B040(a) – Ngā Hapū me Ngā Marae o Whakatōhea","author_or_organisation":"Waitangi Tribunal","publication_date":null,"source_type":"Waitangi Tribunal document","direct_url":"https://forms.justice.govt.nz/search/Documents/WT/wt_DOC_174924765/Wai 1750, B040(a).pdf","page_section_reference":"Section 4.1","access_date":"2026-12-03","relevant_information_supported":"Six recognised hapū; eight active marae.","source_classification":"tribunal_evidence","access_status":"accessible"},
     {"source_id":"SRC-002","full_title":"Story: Te Whakatōhea","author_or_organisation":"Ranginui Walker / Te Ara","publication_date":"2005-02-08 (updated 2017-03-01)","source_type":"Encyclopedia entry","direct_url":"https://teara.govt.nz/en/te-whakatohea","page_section_reference":"Story summary","access_date":"2026-12-03","relevant_information_supported":"Overview of iwi, ancestors, battles, Völkner, contemporary hapū.","source_classification":"secondary_academic","access_status":"accessible"},
@@ -469,7 +514,17 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
     {"source_id":"SRC-V2-040","full_title":"Mokomoko – Dictionary of New Zealand Biography","author_or_organisation":"Te Ara","publication_date":null,"source_type":"Biography","direct_url":"https://teara.govt.nz","page_section_reference":null,"access_date":"2026-12-03","relevant_information_supported":"Mokomoko denied responsibility for Völkner's killing.","source_classification":"secondary_academic","access_status":"accessible"},
     {"source_id":"SRC-V2-041","full_title":"The death penalty – Mokomoko","author_or_organisation":"NZHistory","publication_date":"2020-03-27","source_type":"Government history website","direct_url":"https://nzhistory.govt.nz","page_section_reference":null,"access_date":"2026-12-03","relevant_information_supported":"Mokomoko executed 17 May 1866; denied responsibility.","source_classification":"government_record","access_status":"accessible"},
     {"source_id":"SRC-V2-042","full_title":"Ngāti Muriwai – evidence and submissions","author_or_organisation":"Waitangi Tribunal / High Court","publication_date":null,"source_type":"Tribunal and court documents","direct_url":"https://forms.justice.govt.nz","page_section_reference":"Paragraphs [451]–[453]","access_date":"2026-12-03","relevant_information_supported":"Ngāti Muriwai as separate hapū since 1870s split; practical exclusion from Ōmarumutu.","source_classification":"tribunal_evidence","access_status":"accessible"},
-    {"source_id":"SRC-V2-043","full_title":"Whakatōhea Deed of Settlement – Summary","author_or_organisation":"Te Tari Whakatau","publication_date":"2023-05-27","source_type":"Deed summary","direct_url":"https://whakatau.govt.nz","page_section_reference":null,"access_date":"2026-12-03","relevant_information_supported":"Deed signed 27 May 2023; $100m; 33 sites; final settlement of historical claims.","source_classification":"legal_document","access_status":"accessible"}
+    {"source_id":"SRC-V2-043","full_title":"Whakatōhea Deed of Settlement – Summary","author_or_organisation":"Te Tari Whakatau","publication_date":"2023-05-27","source_type":"Deed summary","direct_url":"https://whakatau.govt.nz","page_section_reference":null,"access_date":"2026-12-03","relevant_information_supported":"Deed signed 27 May 2023; $100m; 33 sites; final settlement of historical claims.","source_classification":"legal_document","access_status":"accessible"},
+    {"source_id":"SRC-V3-044","full_title":"Māori Maps — Ōmarumutu Marae","author_or_organisation":"Māori Maps","publication_date":null,"source_type":"Direct marae profile","direct_url":"https://maorimaps.com/marae/%C5%8Dmarumutu","page_section_reference":null,"access_date":"2026-12-04","relevant_information_supported":"Marae, hapū, wharenui, wharekai, maunga, awa and waka associations.","source_classification":"marae_profile","access_status":"accessible"},
+    {"source_id":"SRC-V3-045","full_title":"Māori Maps — Ōpape Marae","author_or_organisation":"Māori Maps","publication_date":null,"source_type":"Direct marae profile","direct_url":"https://maorimaps.com/marae/opape","page_section_reference":null,"access_date":"2026-12-04","relevant_information_supported":"Marae, hapū, wharenui, wharekai, maunga, awa and waka associations.","source_classification":"marae_profile","access_status":"accessible"},
+    {"source_id":"SRC-V3-046","full_title":"Māori Maps — Waiaua Marae","author_or_organisation":"Māori Maps","publication_date":null,"source_type":"Direct marae profile","direct_url":"https://maorimaps.com/mi/marae/waiaua","page_section_reference":null,"access_date":"2026-12-04","relevant_information_supported":"Ngāti Patumoana (Ngāti Patu), Ruamoko (opened 1899), Te Puritanga, Mākeo and Waiaua.","source_classification":"marae_profile","access_status":"accessible"},
+    {"source_id":"SRC-V3-047","full_title":"Māori Maps — Terere Marae","author_or_organisation":"Māori Maps","publication_date":null,"source_type":"Direct marae profile","direct_url":"https://maorimaps.com/mi/marae/terere","page_section_reference":null,"access_date":"2026-12-04","relevant_information_supported":"Ngāti Ngāhere, Te Iringa, Whiripare, Maungarangi, Ōtara and Pakihi.","source_classification":"marae_profile","access_status":"accessible"},
+    {"source_id":"SRC-V3-048","full_title":"Māori Maps — Ōpeke Marae","author_or_organisation":"Māori Maps","publication_date":null,"source_type":"Direct marae profile","direct_url":"https://www.maorimaps.com/marae/%C5%8Dpeke","page_section_reference":null,"access_date":"2026-12-04","relevant_information_supported":"Ngāti Īrapuaia/Ngāti Ira, Irapuaia, Te Kurapare, Mātiti, Ruahema, Te Awa a Tamatea/Waioweka and alternate marae names.","source_classification":"marae_profile","access_status":"accessible"},
+    {"source_id":"SRC-V3-049","full_title":"Māori Maps — Roimata Marae","author_or_organisation":"Māori Maps","publication_date":null,"source_type":"Direct marae profile","direct_url":"https://maorimaps.com/marae/roimata","page_section_reference":null,"access_date":"2026-12-04","relevant_information_supported":"Te Ao Marama, profile spelling of wharekai, Hiwarau, Te Karaka and Tairongo.","source_classification":"marae_profile","access_status":"accessible"},
+    {"source_id":"SRC-V3-050","full_title":"Māori Maps — Kutarere Marae","author_or_organisation":"Māori Maps","publication_date":null,"source_type":"Direct marae profile","direct_url":"https://maorimaps.com/marae/kutarere","page_section_reference":null,"access_date":"2026-12-04","relevant_information_supported":"Te Poho o Tamaterangi, Ani-i-waho, Tirotirowhitu and Kutarere awa.","source_classification":"marae_profile","access_status":"accessible"},
+    {"source_id":"SRC-V3-051","full_title":"Māori Maps — Maromahue Marae","author_or_organisation":"Māori Maps","publication_date":null,"source_type":"Direct marae profile","direct_url":"https://maorimaps.com/marae/maromahue","page_section_reference":null,"access_date":"2026-12-04","relevant_information_supported":"Pouwharekura, Pukenui-o-raho, Waiotahe/Waiotahi and profile-internal spelling variation for Te Poho o Kahungunu(i).","source_classification":"marae_profile","access_status":"accessible"},
+    {"source_id":"SRC-V3-052","full_title":"Whakatōhea Deed of Settlement Schedule: Documents","author_or_organisation":"Te Tari Whakatau","publication_date":"2023-05-27","source_type":"Settlement schedule","direct_url":"https://whakatau.govt.nz/assets/Treaty-Settlements/FIND_Treaty_Settlements/Whakatohea/DOS_documents/Whakatohea-Documents-Schedule-27-May-2023.pdf#page=9","page_section_reference":"PDF p. 8, Waiaua statement of association","access_date":"2026-12-04","relevant_information_supported":"Te Pahi fortified pā of Ngāti Ngāhere at Waiaua River–Te Māpara stream confluence; Waiaua and Ōmarumutu pepeha include wharekai names.","source_classification":"legal_document","access_status":"accessible"},
+    {"source_id":"SRC-V3-053","full_title":"Local knowledge supplied in this review","author_or_organisation":"Local knowledge supplied in this review","publication_date":null,"source_type":"Community review","direct_url":null,"page_section_reference":null,"access_date":"2026-12-04","relevant_information_supported":"Preferred Roimata wharekai spelling: Umu Tao Noa a Tairongo; confirmation that Te Rere and Terere refer to the same marae.","source_classification":"community_review","access_status":"accessible"}
   ]
 }
 ```
@@ -478,29 +533,148 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
 
 ```json
 {
-  "version": "3.0",
-  "generated": "2026-12-03",
+  "version": "3.1",
+  "generated": "2026-12-04",
   "coverage": {
     "collection_area": "Whakatōhea and the Ōpōtiki region, Eastern Bay of Plenty, New Zealand.",
-    "categories_covered": ["Iwi and hapū identities, including contested statuses","Marae, wharenui and settlements","Maunga, awa, harbour and coastal features","Tūpuna and documented whakapapa relationships","Historical events (pre-contact, Musket Wars, Völkner, Te Tarata, raupatu, Ōpape Reserve, Sim Commission, settlement)","Governance and organisational records"],
-    "record_counts": {"entities": 54, "relationships": 39, "assertions": 26, "name_variants": 12, "events": 16, "sources": 37},
-    "iwi_and_hapū_coverage": {
-      "iwi": ["Whakatōhea"],
-      "hapū_recognised_in_settlement": ["Ngāti Rua (Ngāti Ruatākena)","Ngāi Tamahaua (Ngāi Tama)","Ngāti Patumoana (Ngāti Patu)","Ngāti Ngāhere","Ngāti Ira","Te Ūpokorehe (status contested)"],
-      "additional_group_recorded": ["Ngāti Muriwai (contested seventh hapū)"]
-    },
-    "wharenui_coverage": ["Tūtāmure (Ōmarumutu)","Muriwai (Ōpape)","Ruamoko (Waiaua)","Te Iringa (Te Rere)","Irapuaia (Ōpeke)","Te Ao Marama (Roimata)","Te Poho o Tamaterangi (Kutarere)","Te Poho o Kahungunu (Maromahue)"],
-    "tūpuna_coverage": ["Tarawa","Tautūrangi","Muriwai","Tūtāmure"],
-    "known_gaps": ["Full whakapapa tables linking all tūpuna to specific hapū are not exhaustively collected.","Some Māori Land Court minute books and Native Land Court records were not directly ingested.","Detailed hapū-specific associations for Maungarangi, Mātiti and other maunga remain leads only.","Oral histories held in private collections are not included.","Exact boundaries of many historical pā and papakāinga are not geo-referenced.","Turangapikitoi and Rongopopoia marae histories not collected."],
-    "inaccessible_sources": [{"source":"Whakatōhea Digital Library manuscripts","reason":"Some items have access restrictions; only metadata reviewed."},{"source":"Certain Waitangi Tribunal documents behind authentication","reason":"Some full reports not directly accessible; secondary citations used."}],
-    "incomplete_records": ["Arrival dates for Nukutere and Mataatua waka are approximate.","Casualty figures for Te Tarata vary by source.","Population figures vary by year and source."],
-    "conflicting_descriptions": [
-      {"issue":"Te Ūpokorehe status","description":"Some sources describe Te Ūpokorehe as a hapū of Whakatōhea; others describe it as an iwi. The Supreme Court declined to resolve the question.","sources":["SRC-V2-027","SRC-V2-028","SRC-V2-029"]},
-      {"issue":"Ngāti Muriwai status","description":"Described as a seventh hapū in some contexts; separate status contested.","sources":["SRC-V2-029","SRC-V2-042"]},
-      {"issue":"Mākeo as maunga for all hapū","description":"A Waitangi Tribunal document records an iwi-wide statement, but specific marae and hapū associations are recorded separately. Blanket scope not treated as uncontested customary relationship for every hapū.","sources":["SRC-024","SRC-V2-026"]},
-      {"issue":"Rohe boundaries","description":"Different descriptions exist (Te Ara summary; 1920 evidence; TKM map). Preserved separately.","sources":["SRC-005","SRC-008"]}
+    "categories_covered": [
+      "Iwi and hapū identities, including contested statuses",
+      "Marae, wharenui and settlements",
+      "Maunga, awa, harbour and coastal features",
+      "Tūpuna and documented whakapapa relationships",
+      "Historical events (pre-contact, Musket Wars, Völkner, Te Tarata, raupatu, Ōpape Reserve, Sim Commission, settlement)",
+      "Governance and organisational records"
     ],
-    "areas_requiring_later_investigation": ["Verification of full whakapapa and hapū-specific descent lines.","Geo-referencing of pā, wāhi tapu and papakāinga.","Comparative analysis of Crown and Māori accounts of 1865 events.","Clarification of Te Ūpokorehe and Ngāti Muriwai status through community verification.","Detailed histories of Turangapikitoi and Rongopopoia marae."]
+    "record_counts": {
+      "entities": 69,
+      "relationships": 60,
+      "assertions": 27,
+      "name_variants": 18,
+      "events": 15,
+      "sources": 53
+    },
+    "iwi_and_hapū_coverage": {
+      "iwi": [
+        "Whakatōhea"
+      ],
+      "hapū_recognised_in_settlement": [
+        "Ngāti Rua (Ngāti Ruatākena)",
+        "Ngāi Tamahaua (Ngāi Tama)",
+        "Ngāti Patumoana (Ngāti Patu)",
+        "Ngāti Ngāhere",
+        "Ngāti Ira",
+        "Te Ūpokorehe (status contested)"
+      ],
+      "additional_group_recorded": [
+        "Ngāti Muriwai (contested seventh hapū)"
+      ]
+    },
+    "wharenui_coverage": [
+      "Tūtāmure (Ōmarumutu)",
+      "Muriwai (Ōpape)",
+      "Ruamoko (Waiaua)",
+      "Te Iringa (Te Rere)",
+      "Irapuaia (Ōpeke)",
+      "Te Ao Marama (Roimata)",
+      "Te Poho o Tamaterangi (Kutarere)",
+      "Te Poho o Kahungunu (Maromahue)"
+    ],
+    "tūpuna_coverage": [
+      "Tarawa",
+      "Tautūrangi",
+      "Muriwai",
+      "Tūtāmure"
+    ],
+    "known_gaps": [
+      "Full whakapapa tables linking all tūpuna to specific hapū are not exhaustively collected.",
+      "Some Māori Land Court minute books and Native Land Court records were not directly ingested.",
+      "Detailed hapū-specific associations for Maungarangi and other maunga remain leads; direct profile associations for Mātiti and Ruahema at Ōpeke are recorded.",
+      "Oral histories held in private collections are not included.",
+      "Exact boundaries of many historical pā and papakāinga are not geo-referenced.",
+      "Turangapikitoi and Rongopopoia marae histories not collected."
+    ],
+    "inaccessible_sources": [
+      {
+        "source": "Whakatōhea Digital Library manuscripts",
+        "reason": "Some items have access restrictions; only metadata reviewed."
+      },
+      {
+        "source": "Certain Waitangi Tribunal documents behind authentication",
+        "reason": "Some full reports not directly accessible; secondary citations used."
+      }
+    ],
+    "incomplete_records": [
+      "Arrival dates for Nukutere and Mataatua waka are approximate.",
+      "Casualty figures for Te Tarata vary by source.",
+      "Population figures vary by year and source."
+    ],
+    "conflicting_descriptions": [
+      {
+        "issue": "Te Ūpokorehe status",
+        "description": "Some sources describe Te Ūpokorehe as a hapū of Whakatōhea; others describe it as an iwi. The Supreme Court declined to resolve the question.",
+        "sources": [
+          "SRC-V2-027",
+          "SRC-V2-028",
+          "SRC-V2-029"
+        ]
+      },
+      {
+        "issue": "Ngāti Muriwai status",
+        "description": "Described as a seventh hapū in some contexts; separate status contested.",
+        "sources": [
+          "SRC-V2-029",
+          "SRC-V2-042"
+        ]
+      },
+      {
+        "issue": "Mākeo as maunga for all hapū",
+        "description": "A Waitangi Tribunal document records an iwi-wide statement, but specific marae and hapū associations are recorded separately. Blanket scope not treated as uncontested customary relationship for every hapū.",
+        "sources": [
+          "SRC-024",
+          "SRC-V2-026"
+        ]
+      },
+      {
+        "issue": "Rohe boundaries",
+        "description": "Different descriptions exist (Te Ara summary; 1920 evidence; TKM map). Preserved separately.",
+        "sources": [
+          "SRC-005",
+          "SRC-008"
+        ]
+      },
+      {
+        "issue": "Roimata wharekai spelling",
+        "description": "Māori Maps displays Te Umutao Noa a Tairongo; a local reviewer requests Umu Tao Noa a Tairongo as the preferred display spelling. Both forms are preserved with provenance.",
+        "sources": [
+          "SRC-V3-049",
+          "SRC-V3-053"
+        ]
+      },
+      {
+        "issue": "Maromahue profile spellings",
+        "description": "Māori Maps uses Kahungunui/Kahungunu for Te Poho o Kahungunu(i), and Waiotahe/Waiotahi for the associated awa in different parts of the profile. These differences are retained pending local confirmation.",
+        "sources": [
+          "SRC-V3-051"
+        ]
+      }
+    ],
+    "areas_requiring_later_investigation": [
+      "Verification of full whakapapa and hapū-specific descent lines.",
+      "Geo-referencing of pā, wāhi tapu and papakāinga.",
+      "Comparative analysis of Crown and Māori accounts of 1865 events.",
+      "Clarification of Te Ūpokorehe and Ngāti Muriwai status through community verification.",
+      "Detailed histories of Turangapikitoi and Rongopopoia marae."
+    ],
+    "wharekai_coverage": [
+      "Hine-i-Kauia (Ōmarumutu)",
+      "Tapairu (Ōpape)",
+      "Te Puritanga (Waiaua)",
+      "Whiripare (Terere/Te Rere)",
+      "Te Kurapare (Ōpeke)",
+      "Umu Tao Noa a Tairongo (Roimata; local preferred spelling)",
+      "Ani-i-waho (Kutarere)",
+      "Pouwharekura (Maromahue)"
+    ]
   }
 }
 ```
@@ -511,35 +685,114 @@ Below are the reconciliation report, the corrected V3 dataset (seven files), and
 
 ```json
 {
-  "version": "3.0",
-  "generated": "2026-12-03",
+  "version": "3.1",
+  "generated": "2026-12-04",
   "validation": {
-    "json_parse": {"status": "pass", "files_checked": ["entities_v3.json","relationships_v3.json","assertions_v3.json","name_variants_v3.json","events_v3.json","sources_v3.json","coverage_v3.json","reconciliation_report.json"],"notes": "All files parse as valid JSON."},
-    "id_uniqueness": {"status": "pass", "checks": ["entity_ids unique","relationship_ids unique","assertion_ids unique","variant_ids unique","event_ids unique","source_ids unique"],"notes": "No duplicate IDs found within any ID category."},
+    "json_parse": {
+      "status": "pass",
+      "files_checked": [
+        "entities_v3.json",
+        "relationships_v3.json",
+        "assertions_v3.json",
+        "name_variants_v3.json",
+        "events_v3.json",
+        "sources_v3.json",
+        "coverage_v3.json",
+        "reconciliation_report.json"
+      ],
+      "notes": "All files parse as valid JSON."
+    },
+    "id_uniqueness": {
+      "status": "pass",
+      "checks": [
+        "entity_ids unique",
+        "relationship_ids unique",
+        "assertion_ids unique",
+        "variant_ids unique",
+        "event_ids unique",
+        "source_ids unique"
+      ],
+      "notes": "No duplicate IDs found within any ID category."
+    },
     "entity_reference_integrity": {
       "status": "pass",
-      "checks": ["All relationship subject_entity_id values resolve to existing entities.","All relationship object_entity_id values resolve to existing entities.","All assertion subject_entity_id values resolve to existing entities.","All event associated_entity_ids values resolve to existing entities.","All name_variant associated_entity_id values resolve to existing entities."]
+      "checks": [
+        "All relationship subject_entity_id values resolve to existing entities.",
+        "All relationship object_entity_id values resolve to existing entities.",
+        "All assertion subject_entity_id values resolve to existing entities.",
+        "All event associated_entity_ids values resolve to existing entities.",
+        "All name_variant associated_entity_id values resolve to existing entities."
+      ],
+      "notes": "All relationship, assertion, event and name-variant entity references resolve after the V3.1 additions."
     },
     "source_reference_integrity": {
       "status": "pass",
-      "checks": ["All entity source_references resolve to existing source IDs.","All relationship source_references resolve to existing source IDs.","All assertion source_id values resolve to existing source IDs.","All event source_references resolve to existing source IDs.","All name_variant source_id values resolve to existing source IDs."],
-      "notes": "All 11 previously unresolved references have been resolved. SRC-V2-024 has been corrected to SRC-024 (the V1 Waitangi Tribunal maunga/awa document). Restored sources: SRC-007, SRC-010, SRC-011, SRC-012, SRC-013, SRC-019, SRC-020, SRC-021, SRC-022, SRC-023, SRC-024, SRC-025."
+      "checks": [
+        "All entity source_references resolve to existing source IDs.",
+        "All relationship source_references resolve to existing source IDs.",
+        "All assertion source_id values resolve to existing source IDs.",
+        "All event source_references resolve to existing source IDs.",
+        "All name_variant source_id values resolve to existing source IDs."
+      ],
+      "notes": "All record source references resolve after adding SRC-V3-044 through SRC-V3-053."
     },
     "v1_accounting": {
       "status": "pass",
-      "checks": ["All 43 V1 entities accounted for in reconciliation_report.json.","All 28 V1 relationships accounted for.","All 15 V1 assertions accounted for.","All 8 V1 name variants accounted for (NV-008 rekeyed to NV-V2-001; NV-005 macron form added as NV-V3-001).","All 12 V1 events accounted for (EVT-005 rekeyed to EVT-V2-001; EVT-007 incorporated into EVT-006).","All 25 V1 sources accounted for."],
+      "checks": [
+        "All 43 V1 entities accounted for in reconciliation_report.json.",
+        "All 28 V1 relationships accounted for.",
+        "All 15 V1 assertions accounted for.",
+        "All 8 V1 name variants accounted for (NV-008 rekeyed to NV-V2-001; NV-005 macron form added as NV-V3-001).",
+        "All 12 V1 events accounted for (EVT-005 rekeyed to EVT-V2-001; EVT-007 incorporated into EVT-006).",
+        "All 25 V1 sources accounted for."
+      ],
       "notes": "No V1 record has been silently discarded. Every V1 record appears in the reconciliation report with a status."
     },
     "contested_status_preservation": {
       "status": "pass",
-      "checks": ["Te Ūpokorehe status remains encoded as 'hapū_or_iwi' with dispute_status 'unresolved'.","Ngāti Muriwai status remains 'disputed'.","Mākeo blanket iwi-wide statement is retained as source-specific (AST-V2-005) and not converted into a blanket customary relationship.","Rohe boundary descriptions are preserved as separate source-specific assertions (AST-V2-001, AST-V2-002)."]
+      "checks": [
+        "Te Ūpokorehe status remains encoded as 'hapū_or_iwi' with dispute_status 'unresolved'.",
+        "Ngāti Muriwai status remains 'disputed'.",
+        "Mākeo blanket iwi-wide statement is retained as source-specific (AST-V2-005) and not converted into a blanket customary relationship.",
+        "Rohe boundary descriptions are preserved as separate source-specific assertions (AST-V2-001, AST-V2-002)."
+      ]
     },
-    "v3_additions": {"status": "pass", "added_entities": 12, "added_relationships": 8, "added_assertions": 10, "added_events": 4, "added_sources": 12, "added_name_variants": 1},
+    "v3_additions": {
+      "status": "pass",
+      "added_entities": 27,
+      "added_relationships": 30,
+      "added_assertions": 12,
+      "added_events": 4,
+      "added_sources": 22,
+      "added_name_variants": 7,
+      "notes": "Recomputed from the V3 dataset's original additions plus this source-backed marae detail consolidation."
+    },
     "remaining_unresolved_items": [
-      {"item": "REL-022 (V1 blanket Mākeo relationship)","status": "intentionally not restored","reason": "Superseded by source-specific V2 approach (REL-V2-009, AST-V2-005 to AST-V2-007). Documented in reconciliation report."},
-      {"item": "Full whakapapa verification","status": "outstanding","reason": "Requires Māori Land Court minute books and community verification; outside scope of data reconciliation task."},
-      {"item": "Te Ūpokorehe and Ngāti Muriwai status","status": "requires_community_verification","reason": "Preserved as contested; cannot be resolved by dataset reconciliation."},
-      {"item": "Maunga associations sourced only to Wikipedia (Tarakeha→Ngāi Tamahaua via REL-V2-010; Maungarangi→Ngāti Ngāhere via REL-V2-011)","status": "source_identified_only","reason": "V1 used Wikipedia; V3 retains as discovery lead and flags for further verification."}
+      {
+        "item": "REL-022 (V1 blanket Mākeo relationship)",
+        "status": "intentionally not restored",
+        "reason": "Superseded by source-specific V2 approach (REL-V2-009, AST-V2-005 to AST-V2-007). Documented in reconciliation report."
+      },
+      {
+        "item": "Full whakapapa verification",
+        "status": "outstanding",
+        "reason": "Requires Māori Land Court minute books and community verification; outside scope of data reconciliation task."
+      },
+      {
+        "item": "Te Ūpokorehe and Ngāti Muriwai status",
+        "status": "requires_community_verification",
+        "reason": "Preserved as contested; cannot be resolved by dataset reconciliation."
+      },
+      {
+        "item": "Maunga associations sourced only to Wikipedia (Tarakeha→Ngāi Tamahaua via REL-V2-010; Maungarangi→Ngāti Ngāhere via REL-V2-011)",
+        "status": "source_identified_only",
+        "reason": "V1 used Wikipedia; V3 retains as discovery lead and flags for further verification."
+      },
+      {
+        "item": "Maromahue profile-internal spellings (Te Poho o Kahungunu(i), Waiotahe/Waiotahi)",
+        "status": "source_conflict_preserved",
+        "reason": "Both forms occur in different parts of the Māori Maps profile; retained pending local confirmation."
+      }
     ]
   }
 }
