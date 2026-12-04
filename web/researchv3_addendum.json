@@ -1,0 +1,261 @@
+{
+  "patch_version": "1.0",
+  "applies_to": {
+    "repository": "DiscoveryProtocol/maraeai",
+    "file": "web/researchv3.md",
+    "base_blob_sha": "6db8d68dc7bedf7a7cb991cd6e30e3c871ceb913",
+    "dataset_version": "3.0"
+  },
+  "merge_policy": "Append new records using the dataset's existing schemas. Apply source-reference additions and the scoped name-variant correction to the listed existing IDs. Recompute coverage counts from final arrays and run the existing reference checks after merge. Keep unresolved chart-derived whakapapa outside this patch.",
+  "sources": [
+    {
+      "source_id": "SRC-V3-044",
+      "full_title": "Māori Maps — Ōmarumutu Marae",
+      "author_or_organisation": "Māori Maps",
+      "publication_date": null,
+      "source_type": "Marae profile",
+      "direct_url": "https://maorimaps.com/marae/%C5%8Dmarumutu",
+      "page_section_reference": null,
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Ōmarumutu Marae profile",
+      "source_classification": "direct_marae_profile",
+      "access_status": "accessible"
+    },
+    {
+      "source_id": "SRC-V3-045",
+      "full_title": "Māori Maps — Ōpape Marae",
+      "author_or_organisation": "Māori Maps",
+      "publication_date": null,
+      "source_type": "Marae profile",
+      "direct_url": "https://maorimaps.com/marae/opape",
+      "page_section_reference": null,
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Ōpape Marae profile",
+      "source_classification": "direct_marae_profile",
+      "access_status": "accessible"
+    },
+    {
+      "source_id": "SRC-V3-046",
+      "full_title": "Māori Maps — Waiaua Marae",
+      "author_or_organisation": "Māori Maps",
+      "publication_date": null,
+      "source_type": "Marae profile",
+      "direct_url": "https://maorimaps.com/mi/marae/waiaua",
+      "page_section_reference": null,
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Waiaua Marae, hapū, named buildings and geographic associations",
+      "source_classification": "direct_marae_profile",
+      "access_status": "accessible"
+    },
+    {
+      "source_id": "SRC-V3-047",
+      "full_title": "Māori Maps — Terere Marae",
+      "author_or_organisation": "Māori Maps",
+      "publication_date": null,
+      "source_type": "Marae profile",
+      "direct_url": "https://maorimaps.com/mi/marae/terere",
+      "page_section_reference": null,
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Terere Marae profile and associated names",
+      "source_classification": "direct_marae_profile",
+      "access_status": "accessible"
+    },
+    {
+      "source_id": "SRC-V3-048",
+      "full_title": "Māori Maps — Ōpeke Marae",
+      "author_or_organisation": "Māori Maps",
+      "publication_date": null,
+      "source_type": "Marae profile",
+      "direct_url": "https://www.maorimaps.com/marae/%C5%8Dpeke",
+      "page_section_reference": null,
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Ōpeke Marae profile and alternate profile names",
+      "source_classification": "direct_marae_profile",
+      "access_status": "accessible"
+    },
+    {
+      "source_id": "SRC-V3-049",
+      "full_title": "Māori Maps — Roimata Marae",
+      "author_or_organisation": "Māori Maps",
+      "publication_date": null,
+      "source_type": "Marae profile",
+      "direct_url": "https://maorimaps.com/marae/roimata",
+      "page_section_reference": null,
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Roimata Marae, named wharekai and geographic associations",
+      "source_classification": "direct_marae_profile",
+      "access_status": "accessible"
+    },
+    {
+      "source_id": "SRC-V3-050",
+      "full_title": "Māori Maps — Kutarere Marae",
+      "author_or_organisation": "Māori Maps",
+      "publication_date": null,
+      "source_type": "Marae profile",
+      "direct_url": "https://maorimaps.com/marae/kutarere",
+      "page_section_reference": null,
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Kutarere Marae, named wharenui and geographic associations",
+      "source_classification": "direct_marae_profile",
+      "access_status": "accessible"
+    },
+    {
+      "source_id": "SRC-V3-051",
+      "full_title": "Māori Maps — Maromahue Marae",
+      "author_or_organisation": "Māori Maps",
+      "publication_date": null,
+      "source_type": "Marae profile",
+      "direct_url": "https://maorimaps.com/marae/maromahue",
+      "page_section_reference": null,
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Maromahue Marae, named wharenui and geographic associations",
+      "source_classification": "direct_marae_profile",
+      "access_status": "accessible"
+    },
+    {
+      "source_id": "SRC-V3-052",
+      "full_title": "Whakatohea settlement documents schedule, p. 9",
+      "author_or_organisation": "Te Tari Whakatau",
+      "publication_date": null,
+      "source_type": "Settlement documents schedule",
+      "direct_url": "https://whakatau.govt.nz/assets/Treaty-Settlements/FIND_Treaty_Settlements/Whakatohea/DOS_documents/Whakatohea-Documents-Schedule-27-May-2023.pdf#page=9",
+      "page_section_reference": "Schedule 27, p. 9",
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Te Pahi fortified pā and the Waiaua River–Te Māpara stream confluence",
+      "source_classification": "legal_document",
+      "access_status": "accessible"
+    },
+    {
+      "source_id": "SRC-V3-053",
+      "full_title": "Local knowledge supplied in this review",
+      "author_or_organisation": "Local knowledge supplied in this review",
+      "publication_date": null,
+      "source_type": "Community review",
+      "direct_url": null,
+      "page_section_reference": null,
+      "access_date": "2026-12-04",
+      "relevant_information_supported": "Preferred Roimata wharekai spelling “Umu Tao Noa a Tairongo”; local short-form and name-disambiguation guidance",
+      "source_classification": "community_review",
+      "access_status": "accessible"
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "ENT-V3-057",
+      "entity_type": "pā",
+      "primary_name": "Te Pahi",
+      "description": "Fortified pā of Ngāti Ngāhere identified at the confluence of the Waiaua River and Te Māpara stream.",
+      "context": "Distinct site record; do not conflate with Waiaua Marae or Mākeo.",
+      "location_information": "Confluence of the Waiaua River and Te Māpara stream.",
+      "source_references": [
+        "SRC-V3-052"
+      ]
+    },
+    {
+      "entity_id": "ENT-V3-058",
+      "entity_type": "wharekai",
+      "primary_name": "Umu Tao Noa a Tairongo",
+      "description": "Wharekai associated with Roimata Marae. Preferred display spelling supplied by local reviewer.",
+      "context": "Māori Maps displays “Te Umutao Noa a Tairongo”; retain that spelling as a source variant pending marae confirmation.",
+      "location_information": null,
+      "source_references": [
+        "SRC-V3-049",
+        "SRC-V3-053"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "REL-V3-039",
+      "subject_entity_id": "ENT-V3-058",
+      "relationship_type": "wharekai_of_marae",
+      "object_entity_id": "ENT-013",
+      "relationship_context": "Umu Tao Noa a Tairongo is the wharekai associated with Roimata Marae.",
+      "historical_or_temporal_context": "Current profile information.",
+      "relationship_scope": "marae_building",
+      "source_references": [
+        "SRC-V3-049",
+        "SRC-V3-053"
+      ],
+      "verification_status": "source_supported_with_local_spelling_review",
+      "dispute_status": "spelling_variation_retained"
+    }
+  ],
+  "entity_source_updates": [
+    {
+      "entity_id": "ENT-008",
+      "add_source_references": [
+        "SRC-V3-044"
+      ]
+    },
+    {
+      "entity_id": "ENT-009",
+      "add_source_references": [
+        "SRC-V3-045"
+      ]
+    },
+    {
+      "entity_id": "ENT-010",
+      "add_source_references": [
+        "SRC-V3-046"
+      ]
+    },
+    {
+      "entity_id": "ENT-011",
+      "add_source_references": [
+        "SRC-V3-047"
+      ]
+    },
+    {
+      "entity_id": "ENT-012",
+      "add_source_references": [
+        "SRC-V3-048"
+      ]
+    },
+    {
+      "entity_id": "ENT-013",
+      "add_source_references": [
+        "SRC-V3-049",
+        "SRC-V3-053"
+      ]
+    },
+    {
+      "entity_id": "ENT-014",
+      "add_source_references": [
+        "SRC-V3-050"
+      ]
+    },
+    {
+      "entity_id": "ENT-015",
+      "add_source_references": [
+        "SRC-V3-051"
+      ]
+    }
+  ],
+  "name_variant_updates": [
+    {
+      "variant_id": "NV-003",
+      "associated_entity_id": "ENT-004",
+      "recorded_name": "Ngāti Patu",
+      "variant_type": "locally_used_short_form",
+      "historical_context": "Used as a short form for Ngāti Patumoana in the Whakatōhea/Waiaua context, based on local guidance. This is locality-scoped and does not identify every hapū named Ngāti Patu; do not merge with the separate Hauraki Ngāti Patu associated with Ngāti Maru.",
+      "source_id": "SRC-V3-053"
+    }
+  ],
+  "name_variants": [
+    {
+      "variant_id": "NV-V3-002",
+      "associated_entity_id": "ENT-V3-058",
+      "recorded_name": "Te Umutao Noa a Tairongo",
+      "variant_type": "source_spelling",
+      "historical_context": "Spelling displayed on the Māori Maps Roimata Marae profile; retain alongside the locally supplied preferred spelling “Umu Tao Noa a Tairongo”.",
+      "source_id": "SRC-V3-049"
+    }
+  ],
+  "validation_notes": [
+    "The existing coverage summary counts do not match the arrays reported in the V3 file; recompute all counts when merging rather than carrying stale totals forward.",
+    "Existing Te Rere/Terere variant records already preserve both forms. Local review confirms these refer to the same marae; keep both spellings and the source attribution.",
+    "Keep Kakaho as a separate stream record from the Kutarere awa association; this patch makes no equivalence claim.",
+    "The Te Ara and Te Wehi charts remain source material for later whakapapa reconciliation and are not converted into assertions here."
+  ]
+}
