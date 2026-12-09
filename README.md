@@ -1,4 +1,4 @@
-# MaraeAI
+# Marae-AI
 ### Developing a specialised language model and Indigenous knowledge engine
 
 MaraeAI is a from-scratch small language model (SLM) development project. It tests an alternative approach to AI architecture, knowledge representation and information processing.
