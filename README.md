@@ -1,4 +1,5 @@
 # Marae-AI
+#### A Discovery Protocol Development - Discover, Learn, Apply in the Land of Discovery.
 ### Developing a specialised language model and Indigenous knowledge engine
 
 MaraeAI is a from-scratch small language model (SLM) development project. It tests an alternative approach to AI architecture, knowledge representation and information processing.
