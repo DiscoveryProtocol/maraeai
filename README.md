@@ -1,6 +1,7 @@
 # Marae-AI
 > [!NOTE]
-> A Discovery Protocol Development - Discover, Learn, Apply in the Land of Discovery.
+> A Discovery Protocol Project - Discover, Learn, Apply in the Land of Discovery.
+> Small Language Model (SLM) Ai Development 
 
 ## Developing a specialised language model and Indigenous knowledge engine
 
