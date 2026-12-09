@@ -1,118 +1,151 @@
 # MaraeAI
-### A Māori Knowledge Discovery System
+### Developing a specialised language model and Indigenous knowledge engine
 
-MaraeAI is an experimental project exploring how Māori-related knowledge can be organised, searched and connected through structured data and lightweight software.
+MaraeAI is a from-scratch small language model (SLM) development project. It tests an alternative approach to AI architecture, knowledge representation and information processing.
 
-The project investigates whether useful knowledge discovery can be achieved through well-designed data structures, explicit relationships, contextual matching and transparent retrieval—without making vector databases or computationally intensive methods the default for every task.
+The project began by examining problems in existing AI development approaches, including unnecessary computational complexity, dependence on resource-intensive infrastructure and the use of methods that may be more complicated than the problem requires.
 
-MaraeAI is a prototype and research project. It is not presented as a complete or authoritative source of Māori knowledge, and it does not replace the knowledge, judgement or authority of iwi, hapū, marae or their knowledge holders.
+The central research question is:
 
-## What MaraeAI is exploring
+**Can a useful specialised language model be built around structured knowledge, explicit relationships and efficient processing, rather than relying on computationally intensive techniques by default?**
 
-The system is being developed around several connected capabilities:
+MaraeAI is the core SLM project. The Māori knowledge dataset is its initial real-world test dataset, chosen so the architecture can be developed and evaluated against meaningful cultural information rather than abstract or artificial examples.
 
-- **Structured knowledge:** store identifiable people, groups, places, organisations, events and concepts as independent records.
-- **Relationship mapping:** represent how entities are connected, including whakapapa, affiliation, customary association, historical connection, geographic association and contemporary association.
-- **Entity linking:** recognise names and references in source material and link them to the correct entity records.
-- **Relationship discovery:** identify possible connections that may be implied by context, not only relationships stated in an explicit sentence.
-- **Concept mapping:** explore related terms and ideas through contextual pathways, while preserving distinctions between concepts.
-- **Evidence and provenance:** retain where information came from and distinguish sourced statements from interpretations, inferred connections and unverified material.
+The longer-term direction is an **Indigenous Knowledge Engine**: an architecture that can support different Indigenous cultures, with each culture able to develop, maintain and govern its own knowledge dataset.
 
-A key design principle is that an entity is recorded once and connected to other entities through separate relationship records. For example, a maunga, awa, tūpuna, waka, iwi, hapū or marae can each exist independently and have many different connections. A connection does not automatically establish another kind of relationship.
+## Why Māori knowledge is the first dataset
 
-## Current technical approach
+MaraeAI takes its name from its initial Māori knowledge focus. Building the first dataset around the developer's own culture provides a practical environment for testing how the system handles entities, language, context, relationships, source material and culturally specific knowledge.
 
-The initial prototype uses Python and SQLite, with conventional software logic for data retrieval and matching.
+The Māori dataset is the starting test case, not the limit of the architecture. The intention is to develop a reusable core that can support other Indigenous knowledge datasets without treating different cultures as interchangeable or forcing them into one shared cultural model.
 
-| Component | Current approach |
+Each dataset must be able to preserve its own language, terminology, structures, context, sources and governance requirements.
+
+## Core architecture and application layer
+
+The project has two connected development tracks:
+
+### 1. MaraeAI core — the SLM and knowledge engine
+
+The core is the experimental language-model and knowledge architecture being developed from scratch. It investigates how structured data, entity relationships, contextual matching, deterministic processing and model-based language capabilities can work together.
+
+Key areas of research include:
+
+- Structured knowledge representation.
+- Entity recognition and entity linking.
+- Explicit and candidate relationship extraction.
+- Contextual and weighted retrieval.
+- Concept mapping and terminology relationships.
+- Evidence, source provenance and confidence handling.
+- Efficient processing and reduced infrastructure requirements.
+- Human feedback, auditing and refinement.
+
+The project does not assume that vector search, embeddings or other machine-learning techniques are always unnecessary. It investigates when structured and deterministic methods are sufficient, where model-assisted methods add value, and whether a hybrid architecture can provide a better balance.
+
+### 2. Application layer — using and testing the system
+
+Because the initial dataset is Māori knowledge, an application layer is being developed over the core. This provides a practical interface for interacting with the dataset and testing the developing engine.
+
+The application is not the SLM itself. It is a way to use, inspect and evaluate the underlying knowledge and model capabilities during development.
+
+It allows the project to test real queries, retrieval behaviour, entity matching, relationship discovery, responses and data quality. The application layer can evolve independently from the core engine and should not determine or alter the underlying meaning of knowledge records.
+
+## Initial technical foundation
+
+The early prototype uses Python and SQLite to test structured retrieval and matching.
+
+| Component | Current foundation |
 |---|---|
 | Programming language | Python |
 | Knowledge storage | SQLite |
-| Retrieval | Keyword matching and weighted scoring |
-| Processing | Deterministic application logic |
+| Retrieval experiments | Keyword matching and weighted scoring |
+| Processing experiments | Deterministic application logic |
 | Result handling | Confidence thresholds and tie handling |
-| Refinement | Human feedback and weight adjustment |
+| Refinement experiments | Human feedback and weight adjustment |
 
-The current engine provides a foundation for testing keyword matching, weighted retrieval and confidence controls. It should not be confused with a completed language model or a fully implemented relationship-discovery system.
+This foundation is an early experimental engine, not a claim that a complete SLM has already been trained or implemented. The project is testing and extending the architecture incrementally.
 
-The wider architecture is being developed incrementally. Structured entity and relationship records, source tracking, contextual summaries, entity linking and concept mapping are part of the evolving design.
+## Knowledge architecture
 
-### Design principles
+The developing knowledge system separates five kinds of records:
 
-1. **Keep entities independent.** Do not duplicate a person, place or group just because it is connected to another record.
-2. **Keep relationships distinct.** Whakapapa, affiliation, customary association, historical connection and geographic association are not interchangeable.
-3. **Separate evidence from inference.** A possible connection identified by the system is a candidate for review, not an established fact.
-4. **Preserve context.** A keyword match or shared location alone does not prove a relationship.
-5. **Keep provenance.** Information should remain traceable to the source from which it was obtained.
-6. **Use the simplest suitable method.** Structured retrieval and deterministic processing should be tested before adding more complex techniques where they are not yet needed.
+- **Entities:** identifiable people, groups, places, organisations, concepts and other subjects.
+- **Relationships:** connections between entities, with a defined relationship type and supporting evidence.
+- **Assertions:** statements or claims made by a source or contributor.
+- **Events:** happenings and their participants, places and time context.
+- **Sources:** publications, websites, records and other material from which information is obtained.
+
+Entities are independent records. A tūpuna, maunga, awa, moana, waka, iwi, hapū, marae, wharenui, settlement or organisation can each exist in its own right and connect to many other entities. Connections are stored separately rather than duplicating an entity under another record.
+
+Relationship types must remain distinct. Whakapapa, affiliation, customary association, historical connection, geographic association and contemporary association are not interchangeable. A geographic connection, shared term or appearance in the same article does not by itself establish whakapapa or authority.
+
+### Relationship and concept discovery
+
+A central research goal is to move beyond matching isolated keywords.
+
+The system should be able to recognise references to entities in source material, link those references to the correct records and analyse context for possible relationships—even when a source does not explicitly state every connection.
+
+Possible connections must remain distinguishable from documented and reviewed relationships. A model suggestion is a candidate, not proof.
+
+Concept mapping is related but separate. For example, *karakia* may connect contextually to ideas such as prayer, blessing, spirituality or religion. These concepts are not thereby made equivalent. Conceptual pathways must not be confused with evidence of a relationship between particular people, places or communities.
 
 ## Public sources, data auditing and verification
 
-The current research and prototype use information from publicly accessible sources. These may include publicly available iwi, hapū and marae websites, government and public registries, published research, historical records and other openly accessible material.
+The initial Māori dataset is being researched using publicly accessible material. Sources may include iwi, hapū and marae websites, government and public registries, published research, historical records and other openly accessible sources.
 
-**Using a public source is not the same as having permission or endorsement from the iwi, hapū, marae or people discussed in that source.** MaraeAI does not currently claim hapū permission, endorsement, partnership or authority to represent the communities whose publicly available information may be included in the research.
+**Using a public source does not mean MaraeAI has permission, endorsement or authority from the iwi, hapū, marae or people discussed in that source.** The project does not currently claim hapū permission, endorsement, partnership or authority to represent the communities whose publicly available information may be included in the research.
 
-Public availability also does not automatically make information accurate, complete, current, culturally authoritative or suitable for every use. Information is therefore not treated as verified simply because it appears online or in a published source.
+Public availability also does not automatically make information accurate, complete, current, culturally authoritative or suitable for every use. Information is not treated as verified simply because it appears online or in a publication.
 
-The project’s data-auditing and verification approach is to:
+The data-auditing and verification process is intended to:
 
-1. **Record the source.** Keep the source name, location or URL, publication details where available, and the date accessed.
-2. **Preserve attribution and context.** Record what the source actually says and avoid presenting an extracted summary as the original account.
-3. **Separate claims from findings.** Distinguish a statement made by a source from a fact independently verified by the project.
-4. **Cross-check where possible.** Compare information with other relevant sources, while recognising that multiple sources may repeat the same original account.
-5. **Audit relationships separately.** Do not infer whakapapa, affiliation, customary authority or endorsement from proximity, shared terminology or a general association.
-6. **Assign a review status.** Keep information distinguishable as sourced, cross-checked, unverified, disputed, inferred or requiring further review.
-7. **Retain uncertainty and corrections.** Do not silently resolve conflicting accounts. Record limitations and update records when better evidence becomes available.
+1. **Record provenance:** retain the source name, URL or location, publication details where available, and date accessed.
+2. **Preserve context:** record what the source actually says and avoid presenting an extracted summary as the original account.
+3. **Separate claims from findings:** distinguish a source's statement from something independently corroborated or verified.
+4. **Cross-check information:** compare relevant sources where possible, while recognising that multiple sources may repeat the same original account.
+5. **Audit relationships independently:** do not infer whakapapa, affiliation, customary authority or endorsement from proximity, shared terminology or a general association.
+6. **Track review status:** distinguish sourced, cross-checked, unverified, disputed, inferred and further-review-needed information.
+7. **Retain uncertainty and corrections:** do not silently resolve conflicting accounts; record limitations and update records when better evidence becomes available.
 
-Where appropriate, cultural knowledge and relationships require review or confirmation by people and communities with relevant knowledge and authority. The project recognises that a technical audit cannot substitute for that authority or for direct engagement.
+Where appropriate, cultural knowledge and relationships require review or confirmation by people and communities with relevant knowledge and authority. Technical auditing cannot substitute for that authority or for direct engagement.
 
-The initial use of public material is a research and prototyping approach, not a claim that all publicly accessible information is unrestricted for every purpose. Copyright, source conditions, privacy, cultural sensitivity and any applicable restrictions must still be considered. Private, restricted or confidential knowledge is not to be treated as available for collection merely because the system could technically store it.
+The use of public material is a research and prototyping approach, not a claim that everything publicly accessible is unrestricted for every purpose. Copyright, source conditions, privacy, cultural sensitivity and applicable restrictions must still be considered. Private, restricted or confidential knowledge is not to be treated as available for collection merely because the system could technically store it.
 
-## Knowledge structure
+## Development principles
 
-The developing knowledge architecture separates five kinds of records:
+1. **Architecture before technology:** choose methods based on the problem, not popularity.
+2. **Keep entities independent:** record an entity once and connect it through relationships.
+3. **Keep relationships distinct:** do not collapse different kinds of connection into one generic link.
+4. **Separate evidence from inference:** make the source and status of a connection visible.
+5. **Preserve cultural context:** do not assume one culture's categories or structures apply to another.
+6. **Build incrementally:** test capabilities against real examples before treating them as reliable.
+7. **Use complexity where it adds value:** investigate structured, deterministic, probabilistic and hybrid methods on their merits.
 
-- **Entities:** the people, groups, places, organisations, concepts and other identifiable subjects being described.
-- **Relationships:** the connections between entities, including their type and supporting evidence.
-- **Assertions:** statements or claims made by a source or contributor.
-- **Events:** identifiable happenings and their participants, places and time context.
-- **Sources:** the records, publications, websites and other materials from which information is obtained.
+## Development status and research areas
 
-This separation is intended to make information easier to inspect, correct, trace and extend. The application layer can decide how records are displayed without changing the underlying meaning or status of the knowledge.
+MaraeAI is an active research and development project. The early Python/SQLite prototype provides a foundation for testing structured data and weighted retrieval. The SLM core and the application layer are being developed and evaluated as connected but distinct parts of the project.
 
-## Relationship and concept discovery
+Current and planned research areas include:
 
-Relationship mapping is a central research focus for MaraeAI.
-
-The aim is to move beyond simply finding matching words. The system should be able to recognise references to entities, resolve them to the appropriate records, and examine the context for possible relationships.
-
-For example, an article may mention a tūpuna, a maunga and a hapū without explicitly describing every connection between them. MaraeAI is being designed to investigate whether those connections can be identified as candidates, supported by the relevant passages and source records, and then reviewed.
-
-Concept mapping is a related but separate task. A concept such as *karakia* may be connected to ideas such as prayer, blessing, spirituality or religion through contextual pathways. These connections do not mean the concepts are identical. Conceptual relationships must also remain separate from claims about particular people, places or communities.
-
-The system will investigate a hybrid approach: deterministic structures and recorded relationships as the foundation, with model-assisted suggestions where useful. Similarity or model-generated suggestions are not proof.
-
-## Development status and next steps
-
-MaraeAI is under active development. The prototype is being used to test the foundations before expanding the architecture.
-
-Current areas of investigation include:
-
-- Improving entity and keyword matching.
-- Refining weighted scoring and confidence handling.
+- Improving entity recognition and matching.
+- Refining weighted retrieval and confidence handling.
 - Developing independent entity records and many-to-many relationships.
-- Adding source and evidence tracking.
-- Testing entity recognition and entity linking.
-- Exploring contextual relationship extraction.
+- Building source, assertion and evidence tracking.
+- Testing entity linking and contextual relationship extraction.
 - Developing reusable concept maps and contextual pathways.
-- Auditing results for incorrect matches, unsupported inferences and missing context.
+- Evaluating deterministic, model-assisted and hybrid approaches.
+- Testing the system through the Māori dataset and application layer.
+- Auditing for incorrect matches, unsupported inferences and missing context.
+- Exploring how the core architecture can support independently governed Indigenous datasets.
 
-New capabilities should be tested against actual examples and reviewed for accuracy, explainability and practical value before being treated as reliable features.
+New capabilities should be evaluated against real examples for accuracy, explainability, computational cost and practical usefulness. The project does not assume that one method will solve every task.
 
-## Project objective
+## Long-term objective
 
-The objective is to develop a lightweight, transparent and carefully governed knowledge-discovery system that can help people explore information and connections across a specialised knowledge domain.
+The long-term objective is to develop a specialised SLM and an extensible Indigenous knowledge engine: a system that can help organise, retrieve, connect and explore knowledge while preserving the context and distinctions of each culture's dataset.
 
-MaraeAI is not intended to decide who holds cultural authority, determine the truth of contested histories, or replace community knowledge and decision-making. Its role is to organise information, make sources traceable, identify possible connections and make uncertainty visible.
+MaraeAI begins with Māori knowledge as its first test environment. The wider ambition is to make the underlying architecture adaptable so other Indigenous communities can build and govern their own datasets on their own terms.
 
-**Explore knowledge. Discover connections. Keep the evidence visible.**
+The system is intended to support knowledge exploration, not to decide cultural authority, settle contested histories or replace community knowledge and decision-making.
+
+**Build the core. Test it with real knowledge. Discover the connections.**
